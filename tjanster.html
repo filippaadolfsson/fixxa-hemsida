@@ -1,0 +1,295 @@
+<!doctype html>
+<html lang="sv">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tjänster – Fixxa</title>
+<meta name="description" content="Marknadsföring, event, resor och städ för företag i Stockholm. En kontakt, en faktura.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Fixxa">
+<meta property="og:title" content="Tjänster – Fixxa">
+<meta property="og:description" content="Marknadsföring, event, resor och städ. En kontakt, en faktura.">
+<meta property="og:image" content="https://filippaadolfsson.github.io/fixxa-hemsida/og-v3.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:url" content="https://filippaadolfsson.github.io/fixxa-hemsida/tjanster.html">
+<meta property="og:locale" content="sv_SE">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0B0B0C">
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#0B0B0C;--muted:#55555C;--soft:#F2F1EE;--violet:#4B36D6;--green:#3BD688}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:Inter,system-ui,sans-serif;color:var(--ink);background:#fff;line-height:1.5}
+a{color:inherit}
+h1,h2,h3{font-family:Manrope,sans-serif;font-weight:800;margin:0;letter-spacing:-.05em}
+p{margin:0}
+.wrap{max-width:1280px;margin:0 auto;padding:0 32px}
+.btn{display:inline-flex;align-items:center;justify-content:center;text-decoration:none;font-weight:600;font-size:17px;padding:17px 28px;border-radius:999px;border:0;cursor:pointer;font-family:inherit;min-height:52px}
+.btn-dark{background:var(--ink);color:#fff}.btn-dark:hover{background:#2a2a2e}
+.btn-white{background:#fff;color:var(--ink)}.btn-white:hover{background:#ececec}
+.btn-soft{background:var(--soft);color:var(--ink)}.btn-soft:hover{background:#e7e5e0}
+a:focus-visible,button:focus-visible{outline:3px solid var(--violet);outline-offset:2px}
+header{display:flex;flex-wrap:wrap;gap:16px;align-items:center;justify-content:space-between;padding-top:24px;padding-bottom:24px}
+.logo{font-family:Manrope,sans-serif;font-weight:800;font-size:26px;letter-spacing:-.04em;text-decoration:none}
+nav{display:flex;flex-wrap:wrap;gap:28px;align-items:center;font-size:15px;font-weight:500}
+nav a{text-decoration:none}
+nav a[aria-current]{font-weight:600;border-bottom:2px solid var(--ink);padding-bottom:4px}
+nav .btn{font-size:15px;padding:12px 20px;min-height:44px}
+.h2{font-size:clamp(40px,5vw,64px);line-height:1}
+
+.hero{display:flex;flex-wrap:wrap;gap:64px;align-items:center;padding-top:48px;padding-bottom:112px}
+.hero>.txt{flex:1 1 500px;min-width:0}
+.pill{margin:0 0 22px;display:inline-flex;gap:8px;align-items:center;font-size:14px;font-weight:600;background:var(--soft);border-radius:999px;padding:8px 14px}
+.pill i{width:8px;height:8px;border-radius:50%;background:var(--green)}
+.hero h1{font-size:clamp(56px,8vw,96px);line-height:.95;letter-spacing:-.055em}
+.hero .sub{margin-top:26px;max-width:520px;font-size:20px;color:var(--muted)}
+.ctas{margin-top:36px;display:flex;flex-wrap:wrap;gap:12px}
+.todo{flex:1 1 440px;min-width:0;background:var(--soft);border-radius:40px;padding:32px;display:flex;flex-direction:column;gap:10px}
+.todo-head{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:8px}
+.todo-head b{font-family:Manrope,sans-serif;font-weight:800;font-size:22px;letter-spacing:-.03em}
+.todo-head span{font-size:13px;font-weight:600;background:#fff;border-radius:999px;padding:6px 12px;white-space:nowrap}
+.item{background:#fff;border-radius:20px;padding:16px 18px;display:flex;gap:14px;align-items:center}
+.check{width:28px;height:28px;border-radius:50%;border:2px solid #D5D2CB;flex:none;display:flex;align-items:center;justify-content:center;font-size:14px;font-weight:700}
+.item.done .check{background:var(--green);border-color:var(--green);color:var(--ink);animation:pop .35s ease-out}
+.item.done .text{color:#8A8A90}
+.item .text{flex:1;min-width:0;font-weight:600;font-size:16px}
+.tag{font-size:12px;font-weight:600;padding:5px 10px;border-radius:999px;white-space:nowrap}
+.todo button{margin-top:8px;font:inherit;font-weight:600;font-size:16px;min-height:54px;border:0;border-radius:999px;cursor:pointer;background:var(--ink);color:#fff}
+.todo button.all{background:var(--green);color:var(--ink)}
+@keyframes pop{0%{transform:scale(.6);opacity:0}70%{transform:scale(1.15);opacity:1}100%{transform:scale(1)}}
+
+.band{max-width:1376px;margin:0 auto;padding:0 16px 16px}
+.svc{border-radius:48px;padding:72px 64px;display:flex;flex-wrap:wrap;gap:64px;align-items:center}
+.svc.rev{flex-wrap:wrap-reverse}
+.svc>.txt{flex:1 1 460px;min-width:0}
+.svc .num{margin-bottom:18px;font-size:15px;font-weight:600}
+.svc .lede{margin-top:22px;font-size:19px;line-height:1.55;max-width:480px}
+.chips{margin-top:28px;display:flex;flex-wrap:wrap;gap:8px}
+.chips span{font-size:15px;font-weight:500;background:#fff;border-radius:999px;padding:10px 16px}
+.vis{flex:0 1 400px;min-width:0;margin:0 auto}
+.panel{background:#fff;border-radius:32px;padding:28px;display:flex;flex-direction:column;gap:6px}
+.line{display:flex;gap:16px;padding:12px 0;border-top:1px solid #F0EDE8;font-size:15px}
+.line.sb{justify-content:space-between}
+.toast{align-self:flex-end;background:var(--ink);color:#fff;border-radius:18px;padding:14px 18px;display:flex;gap:10px;align-items:center;font-size:15px;font-weight:600}
+.dot{width:24px;height:24px;border-radius:50%;background:var(--green);color:var(--ink);display:inline-flex;align-items:center;justify-content:center;font-size:13px;flex:none}
+
+.extras{padding-top:104px;padding-bottom:120px}
+.extras .lead{margin:12px 0 36px;font-size:19px;color:var(--muted)}
+.words{display:flex;flex-wrap:wrap;gap:10px}
+.words a{text-decoration:none;font-family:Manrope,sans-serif;font-weight:800;font-size:26px;letter-spacing:-.03em;padding:16px 26px;border-radius:999px}
+.why{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;padding-bottom:120px}
+.why div{background:var(--soft);border-radius:32px;padding:32px}
+.why b{display:block;font-family:Manrope,sans-serif;font-weight:800;font-size:40px;letter-spacing:-.05em;line-height:1.1}
+.why p{margin-top:10px;font-size:16px;color:var(--muted)}
+.cta{background:var(--ink);color:#fff;border-radius:48px;padding:88px 64px;text-align:center}
+.cta h2{max-width:900px;margin:0 auto;font-size:clamp(40px,6vw,72px);line-height:.98;letter-spacing:-.055em}
+.cta p{margin:22px auto 0;max-width:520px;font-size:19px;color:rgba(255,255,255,.75)}
+.cta .btn{margin-top:36px}
+footer{display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between;align-items:center;color:var(--muted);font-size:15px;padding-top:24px;padding-bottom:56px}
+footer .logo{color:var(--ink);font-size:24px}
+@media (prefers-reduced-motion:reduce){.item.done .check{animation:none}}
+
+@media (max-width:1000px){.why{grid-template-columns:1fr}}
+@media (max-width:640px){
+.wrap{padding:0 18px}
+header{padding:20px 18px 4px}
+nav a:not(.btn){display:none}
+header .btn{padding:10px 18px;min-height:40px;font-size:14px}
+.logo{font-size:24px}
+.hero{padding-top:24px;padding-bottom:64px;gap:40px}
+.hero h1{font-size:52px}
+.hero .sub{font-size:17px;margin-top:18px}
+.ctas .btn{width:100%}
+.todo{padding:18px;border-radius:28px}
+.todo-head b{font-size:18px}
+.item{padding:13px 14px;gap:12px;border-radius:16px}
+.item .text{font-size:14px}
+.h2{font-size:36px}
+.band{padding:0 8px 10px}
+.svc{padding:40px 20px;border-radius:32px;gap:36px}
+.svc .lede{font-size:16px}
+.chips span{font-size:14px;padding:8px 14px}
+.panel{padding:20px;border-radius:24px}
+.extras{padding-top:62px;padding-bottom:72px}
+.extras .lead{font-size:16px;margin-bottom:24px}
+.words{gap:8px}
+.words a{font-size:18px;padding:12px 18px}
+.why{padding-bottom:72px;gap:10px}
+.why div{padding:24px;border-radius:24px}
+.why b{font-size:30px}
+.cta{padding:48px 22px;border-radius:32px}
+.cta p{font-size:16px}
+.cta .btn{width:100%}
+}
+</style>
+</head>
+<body>
+
+<header class="wrap">
+<a class="logo" href="./">fixxa</a>
+<nav>
+<a href="tjanster.html" aria-current="page">Tjänster</a>
+<a href="produkter.html">Produkter</a>
+<a href="./#avtalskoll">Avtalskoll</a>
+<a href="./#offert" class="btn btn-dark">Begär offert</a>
+</nav>
+</header>
+
+<main>
+<section class="wrap hero">
+<div class="txt">
+<p class="pill"><i></i>Marknadsföring · event · resor · städ</p>
+<h1>Er att <span style="white-space:nowrap">göra-lista?</span></h1>
+<p class="sub">Allt det där som hamnar mellan stolarna på kontoret. Samma kontakt som för era profilprodukter, och allt på en faktura.</p>
+<div class="ctas">
+<a class="btn btn-dark" href="./#offert">Berätta vad ni behöver</a>
+<a class="btn btn-soft" href="#marknad">Se vad vi fixar</a>
+</div>
+</div>
+<div class="todo">
+<div class="todo-head"><b>Att göra den här veckan</b><span id="todo-count" aria-live="polite">0 av 5 klara</span></div>
+<div class="item"><span class="check"></span><span class="text">Boka lokal till kick-offen</span><span class="tag" style="background:#FFE4D6;color:#9A3412">Event</span></div>
+<div class="item"><span class="check"></span><span class="text">Ny roll-up till mässan</span><span class="tag" style="background:#E6E2FF;color:#3A2BB0">Marknad</span></div>
+<div class="item"><span class="check"></span><span class="text">Hotell och flyg till säljresan</span><span class="tag" style="background:#E1EEFF;color:#0B4F8A">Resa</span></div>
+<div class="item"><span class="check"></span><span class="text">Slut på handsprit och papper</span><span class="tag" style="background:#DFF5E8;color:#13643F">Städ</span></div>
+<div class="item"><span class="check"></span><span class="text">Tröjor till nya kollegorna</span><span class="tag" style="background:#F7E1F2;color:#8A1F77">Kläder</span></div>
+<button type="button" id="handover">Lämna över till Fixxa</button>
+</div>
+</section>
+
+<section id="marknad" class="band">
+<div class="svc" style="background:#E6E2FF">
+<div class="txt">
+<p class="num" style="color:#3A2BB0">01 · Marknadsföring</p>
+<h2 class="h2">Syns ni där era kunder finns?</h2>
+<p class="lede" style="color:#2E2A4A">Från en enkel kampanj till hela mässmontern. Vi tar fram det som behövs och ser till att allt hänger ihop med er profil.</p>
+<div class="chips"><span>Kampanjer och annonser</span><span>Innehåll till sociala medier</span><span>Visitkort och trycksaker</span><span>Roll-ups och skyltar</span><span>Nyhetsbrev</span></div>
+</div>
+<div class="vis" style="display:flex;flex-direction:column;gap:12px">
+<div class="panel" style="padding:20px;gap:14px">
+<div style="display:flex;gap:10px;align-items:center"><span style="width:36px;height:36px;border-radius:50%;background:#0B0B0C;color:#fff;font-family:Manrope,sans-serif;font-weight:800;font-size:13px;display:flex;align-items:center;justify-content:center">ER</span><div><p style="font-weight:600;font-size:14px">Ert företag</p><p style="font-size:12px;color:#55555C">Sponsrat</p></div></div>
+<div style="aspect-ratio:4/3;border-radius:22px;background:#4B36D6;color:#fff;display:flex;flex-direction:column;justify-content:flex-end;padding:22px"><p style="font-family:Manrope,sans-serif;font-weight:800;font-size:34px;line-height:1;letter-spacing:-.04em">Er kampanj här.</p><p style="margin-top:8px;font-size:14px;color:rgba(255,255,255,.8)">Text, bild och annons, klart att publicera.</p></div>
+</div>
+<div class="toast"><span class="dot">✓</span>Kampanj publicerad</div>
+</div>
+</div>
+</section>
+
+<section id="event" class="band">
+<div class="svc rev" style="background:#FFE4D6">
+<div class="vis panel">
+<p style="font-size:13px;font-weight:600;color:#9A3412">Kick-off · [DATUM]</p>
+<p style="margin-bottom:12px;font-family:Manrope,sans-serif;font-weight:800;font-size:26px;letter-spacing:-.03em">Dagens program</p>
+<div class="line"><b style="width:52px;color:#9A3412">09:00</b><span>Frukost och välkomstpaket</span></div>
+<div class="line"><b style="width:52px;color:#9A3412">10:00</b><span>Workshop i lokalen</span></div>
+<div class="line"><b style="width:52px;color:#9A3412">14:00</b><span>Teamaktivitet</span></div>
+<div class="line"><b style="width:52px;color:#9A3412">18:00</b><span>Middag och DJ</span></div>
+<div style="margin-top:10px;background:#FFE4D6;border-radius:16px;padding:12px 14px;font-size:14px;font-weight:600;color:#9A3412">Lokal, mat, tröjor och program: fixat</div>
+</div>
+<div class="txt">
+<p class="num" style="color:#9A3412">02 · Event och kick-off</p>
+<h2 class="h2">Kick-off om en månad. Ingen har bokat något.</h2>
+<p class="lede" style="color:#5A2A12">Låter det bekant? Vi planerar hela dagen, från lokal och mat till matchande tröjor och giveaways. Ni behöver bara dyka upp.</p>
+<div class="chips"><span>Kick-offs</span><span>Julfester och AW</span><span>Konferenser</span><span>Mässor</span><span>Kundevent</span></div>
+</div>
+</div>
+</section>
+
+<section id="resor" class="band">
+<div class="svc" style="background:#E1EEFF">
+<div class="txt">
+<p class="num" style="color:#0B4F8A">03 · Resor</p>
+<h2 class="h2">Konferensresa utan<br>Excel-kaos.</h2>
+<p class="lede" style="color:#12304F">Flyg, hotell och aktiviteter för hela gruppen. Ni säger vart och när, vi löser resten och samlar allt på en faktura.</p>
+<div class="chips"><span>Konferensresor</span><span>Säljresor</span><span>Teamdagar</span><span>Hotell och flyg</span></div>
+</div>
+<div class="vis" style="background:#fff;border-radius:32px;overflow:hidden">
+<div style="background:#0B4F8A;color:#fff;padding:22px 26px;display:flex;justify-content:space-between;align-items:center;gap:12px"><span style="font-family:Manrope,sans-serif;font-weight:800;font-size:18px">Teamresa</span><span style="font-size:13px;font-weight:600;background:rgba(255,255,255,.18);border-radius:999px;padding:6px 12px">12 resenärer</span></div>
+<div style="padding:26px;display:flex;justify-content:space-between;align-items:center">
+<div><p style="font-family:Manrope,sans-serif;font-weight:800;font-size:44px;letter-spacing:-.04em;line-height:1.2">ARN</p><p style="font-size:13px;color:#55555C">Stockholm</p></div>
+<svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#0B4F8A" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12h17M14 7l5 5-5 5"/></svg>
+<div style="text-align:right"><p style="font-family:Manrope,sans-serif;font-weight:800;font-size:44px;letter-spacing:-.04em;line-height:1.2">BCN</p><p style="font-size:13px;color:#55555C">Barcelona</p></div>
+</div>
+<div style="border-top:2px dashed #E1EEFF;padding:18px 26px 26px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;font-size:13px">
+<div><p style="color:#55555C">Flyg</p><p style="margin-top:2px;font-weight:600">Bokat ✓</p></div>
+<div><p style="color:#55555C">Hotell</p><p style="margin-top:2px;font-weight:600">Bokat ✓</p></div>
+<div><p style="color:#55555C">Middag</p><p style="margin-top:2px;font-weight:600">Bokat ✓</p></div>
+</div>
+</div>
+</div>
+</section>
+
+<section id="stad" class="band">
+<div class="svc rev" style="background:#DFF5E8">
+<div class="vis panel" style="gap:12px">
+<div style="display:flex;justify-content:space-between;align-items:center;gap:12px"><p style="font-family:Manrope,sans-serif;font-weight:800;font-size:22px;letter-spacing:-.03em">Kontorspåfyllning</p><span class="tag" style="background:#DFF5E8;color:#13643F">Återkommande</span></div>
+<div class="line sb"><span>Toalett- och hushållspapper</span><b style="color:#13643F">✓</b></div>
+<div class="line sb"><span>Handtvål och handsprit</span><b style="color:#13643F">✓</b></div>
+<div class="line sb"><span>Diskmedel och sopsäckar</span><b style="color:#13643F">✓</b></div>
+<div class="line sb"><span>Städmaterial</span><b style="color:#13643F">✓</b></div>
+<div style="background:#0B0B0C;color:#fff;border-radius:16px;padding:14px 16px;font-size:14px;font-weight:600">Levereras innan det tar slut</div>
+</div>
+<div class="txt">
+<p class="num" style="color:#13643F">04 · Städ och hygien</p>
+<h2 class="h2">Slut på papper. Igen.</h2>
+<p class="lede" style="color:#123F28">Ingen ska behöva springa till affären på lunchen. Vi ser till att förbrukningsartiklarna kommer löpande, så att det alltid finns.</p>
+<div class="chips"><span>Papper och hygien</span><span>Städmaterial</span><span>Kök och fika</span><span>Löpande leveranser</span></div>
+</div>
+</div>
+</section>
+
+<section class="wrap extras">
+<h2 class="h2">Och allt det andra.</h2>
+<p class="lead">Står det inte här? Fråga ändå. Det är oftast något vi kan fixa.</p>
+<div class="words" id="words"></div>
+</section>
+
+<section class="wrap why">
+<div><b>En kontakt</b><p>Ett nummer att ringa, oavsett om det gäller tröjor eller en resa.</p></div>
+<div><b>En faktura</b><p>Allt samlat, i stället för tio leverantörer och tio fakturor.</p></div>
+<div><b>Mer tid</b><p>Ni lägger tiden på ert jobb. Vi jagar leverantörer.</p></div>
+</section>
+
+<section class="band" style="padding-bottom:96px">
+<div class="cta">
+<h2>Vad står överst på er lista?</h2>
+<p>Berätta vad ni behöver, så återkommer vi inom en arbetsdag.</p>
+<a class="btn btn-white" href="./#offert">Skicka en förfrågan</a>
+</div>
+</section>
+</main>
+
+<footer class="wrap">
+<div class="logo">fixxa</div>
+<div>Stockholm · [E-POST] · [TELEFON]</div>
+</footer>
+
+<script>
+(function(){
+  var pal=[['#FFE4D6','#9A3412'],['#E6E2FF','#3A2BB0'],['#DFF5E8','#13643F'],['#F7E1F2','#8A1F77'],['#E1EEFF','#0B4F8A'],['#FFF2D6','#7A4D00'],['#DDF2F3','#0B5F64'],['#FDE1EA','#9D1D4B']];
+  var words=['Välkomstpaket','Julklappar','Visitkort','Kontorsmaterial','Fika och frukt','Blommor','Fotografering','Hemsidor','Presenter till kunder','Arbetskläder'];
+  var box=document.getElementById('words');
+  words.forEach(function(w,i){var a=document.createElement('a');a.href='./?p='+encodeURIComponent(w)+'#offert';a.textContent=w;a.style.background=pal[i%pal.length][0];a.style.color=pal[i%pal.length][1];box.appendChild(a)});
+  var items=document.querySelectorAll('.item'),btn=document.getElementById('handover'),count=document.getElementById('todo-count'),done=0,timer=null;
+  function paint(){
+    items.forEach(function(el,k){var d=k<done;el.classList.toggle('done',d);el.querySelector('.check').textContent=d?'✓':''});
+    count.textContent=done+' av '+items.length+' klara';
+    var all=done>=items.length;btn.classList.toggle('all',all);
+    btn.textContent=all?'Fixat. Vad mer?':(timer?'Fixar…':'Lämna över till Fixxa');
+  }
+  btn.addEventListener('click',function(){
+    if(timer)return;
+    if(done>=items.length){done=0;paint();return}
+    timer=setInterval(function(){done++;if(done>=items.length){clearInterval(timer);timer=null}paint()},450);
+    paint();
+  });
+})();
+</script>
+</body>
+</html>
