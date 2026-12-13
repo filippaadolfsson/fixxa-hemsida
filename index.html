@@ -69,8 +69,10 @@ form,.thanks{background:#fff;border-radius:24px;padding:40px;display:flex;flex-d
 fieldset{border:0;margin:0;padding:0}
 legend{font-weight:600;margin-bottom:12px}
 .chips{display:flex;flex-wrap:wrap;gap:10px}
-.chip{font:inherit;font-size:15px;font-weight:500;min-height:44px;padding:10px 18px;border-radius:999px;border:1.5px solid var(--line);background:#fff;color:var(--ink);cursor:pointer}
-.chip[aria-pressed="true"]{background:var(--ink);border-color:var(--ink);color:var(--ground)}
+.chip{font:inherit;font-size:15px;font-weight:500;min-height:44px;padding:10px 18px;border-radius:999px;border:1.5px solid transparent;background:var(--c-bg);color:var(--c-fg);cursor:pointer;line-height:1.25}
+.chip:hover{border-color:var(--c-sbg)}
+.chip[aria-pressed="true"]{background:var(--c-sbg);border-color:var(--c-sbg);color:var(--c-sfg)}
+.chip[aria-pressed="true"]::before{content:"\2713\00a0"}
 label{display:flex;flex-direction:column;gap:8px;font-weight:600}
 input,textarea{font:inherit;font-weight:400;border:1.5px solid var(--line);border-radius:12px;padding:14px;background:#fff;color:var(--ink)}
 input:focus,textarea:focus,.chip:focus-visible,.btn:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
@@ -85,8 +87,8 @@ footer .logo{font-size:22px;color:var(--ink)}
 .form-wrap{padding-top:64px;padding-bottom:64px}
 form,.thanks{padding:20px;gap:20px;border-radius:20px}
 legend{font-size:16px;margin-bottom:10px}
-.chips{gap:8px}
-.chip{font-size:14px;padding:0 14px;min-height:40px;border-width:1px}
+.chips{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.chip{font-size:14px;padding:6px 10px;min-height:44px;border-radius:14px;border-width:1px;display:flex;align-items:center;justify-content:center;text-align:center}
 label{font-size:15px;gap:6px}
 input,textarea{font-size:16px;padding:12px;border-radius:10px}
 textarea{min-height:96px}
@@ -194,11 +196,12 @@ form .btn{align-self:stretch;text-align:center}}
 
 <script>
 (function(){
-  var labels=['Företagskläder','Profilprodukter','Mässa','Event eller kick-off','Visitkort och tryck','Välkomstpaket','Marknadsföring','Städ- och hygienartiklar','Resa','Något annat'];
+  var labels=[['Företagskläder','#FFF4EE','#9A3412','#E8501A','#fff'],['Profilprodukter','#F1F4FF','#2438A8','#2F4BE8','#fff'],['Mässa','#EEF8F2','#166044','#1C8A5A','#fff'],['Event eller kick-off','#F6F1FE','#5B2DB0','#7A3FE0','#fff'],['Visitkort och tryck','#FDF1F5','#9D1D4B','#D6336C','#fff'],['Välkomstpaket','#EEF8F8','#0B5F64','#0E7F86','#fff'],['Marknadsföring','#FFF9E8','#7A4D00','#E0A400','#2B1C00'],['Resa','#EFF6FF','#0B4F8A','#1E78C8','#fff'],['Städ- och hygienartiklar','#F3F9EC','#3B6212','#5B8C1E','#fff'],['Något annat','#F5F5F2','#3D3C39','#15151A','#fff']];
   var box=document.getElementById('chips'), hidden=document.getElementById('tjanster-val');
   function sync(){hidden.value=[].slice.call(box.querySelectorAll('[aria-pressed="true"]')).map(function(b){return b.textContent}).join(', ')}
-  labels.forEach(function(l){
-    var b=document.createElement('button');b.type='button';b.className='chip';b.textContent=l;b.setAttribute('aria-pressed','false');
+  labels.forEach(function(c){
+    var b=document.createElement('button');b.type='button';b.className='chip';b.textContent=c[0];b.setAttribute('aria-pressed','false');
+    b.style.setProperty('--c-bg',c[1]);b.style.setProperty('--c-fg',c[2]);b.style.setProperty('--c-sbg',c[3]);b.style.setProperty('--c-sfg',c[4]);
     b.addEventListener('click',function(){b.setAttribute('aria-pressed',b.getAttribute('aria-pressed')==='true'?'false':'true');sync()});
     box.appendChild(b);
   });
