@@ -32,11 +32,11 @@ nav .btn{font-size:15px;padding:12px 20px}
 .hero-text{flex:999 1 520px;min-width:0}
 .eyebrow{margin:0 0 20px;font-size:14px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--soft)}
 .hero h1{font-size:clamp(44px,6vw,72px);line-height:1.02;letter-spacing:-0.03em}
-.hero h1 span{color:var(--accent)}
+.hero h1 .fx-word{color:var(--accent)}
 .lead{margin:28px 0 0;font-size:20px;line-height:1.55;color:var(--muted);max-width:560px}
 .ctas{margin-top:40px;display:flex;flex-wrap:wrap;gap:14px}
 .hero-media{flex:1 1 380px;min-width:0;position:relative}
-.hero-img{width:100%;aspect-ratio:4/5;border-radius:28px;background:#E9E4DA;object-fit:cover;display:block}
+.hero-img{width:100%;height:auto;aspect-ratio:4/5;border-radius:28px;background:#EFE6D8;object-fit:cover;display:block}
 .hero-card{position:absolute;left:-24px;bottom:32px;width:300px;max-width:80%;background:#fff;border-radius:20px;padding:20px;box-shadow:0 12px 32px rgba(21,21,26,.12)}
 .hero-card p{margin:8px 0 0;font-size:14px;color:var(--soft)}
 @keyframes fxIn{from{opacity:0;transform:translateY(.4em)}to{opacity:1;transform:none}}
@@ -101,7 +101,7 @@ footer .logo{font-size:22px;color:var(--ink)}
 <div class="wrap hero">
 <div class="hero-text">
 <p class="eyebrow">Stockholm · för företag</p>
-<h1>Allt ert företag behöver.</h1>
+<h1 aria-label="Allt ert företag behöver, vill ha, längtar efter, saknar och önskar"><span aria-hidden="true">Allt ert företag<br><span class="fx-word" id="hero-word">behöver</span></span></h1>
 <p class="lead">Företagskläder, profilprodukter, events, mässor, resor och marknadsföring. Ni berättar vad ni behöver, vi fixar resten. Inga fler leverantörer att jaga.</p>
 <div class="ctas">
 <a href="#offert" class="btn btn-accent">Skicka en förfrågan</a>
@@ -109,8 +109,7 @@ footer .logo{font-size:22px;color:var(--ink)}
 </div>
 </div>
 <div class="hero-media">
-<!-- Herobild: byt div mot <img class="hero-img" src="bild.jpg" alt="..."> -->
-<div class="hero-img" aria-hidden="true"></div>
+<img class="hero-img" src="hero.webp" width="800" height="1000" alt="Profilprodukter som Fixxa fixar: hoodie, tygkasse, flaska, presentlåda, visitkort, mugg, flygbiljett, discokula, namnbricka, tvål, papper och anteckningsbok">
 <div class="hero-card"><div class="order-top"><span>Kick-off, 40 personer</span><span class="pill" style="background:#DDF3E4;color:#1D5B33">Klart</span></div><p>Lokal, mat, DJ och tröjor med logga</p></div>
 </div>
 </div>
@@ -204,11 +203,14 @@ footer .logo{font-size:22px;color:var(--ink)}
   });
   var words=['kläder','merch','resor','visitkort','tryck','hemsidor','julklappar'];
   var colors=['#E8501A','#2F4BE8','#1C8A5A','#7A3FE0','#D6336C','#0E7F86','#C2410C'];
-  var w=document.getElementById('fx-word'), i=0;
+  var w=document.getElementById('fx-word'), i=0, hi=0;
   setInterval(function(){
     i=(i+1)%words.length;
     var n=w.cloneNode(false); n.textContent=words[i]; n.style.color=colors[i];
     w.parentNode.replaceChild(n,w); w=n;
+    var hw=['behöver','vill ha','längtar efter','saknar','önskar'];
+    var h=document.getElementById('hero-word'), hn=h.cloneNode(false); hi=(hi+1)%hw.length; hn.textContent=hw[hi];
+    h.parentNode.replaceChild(hn,h);
   },2000);
 })();
 </script>
