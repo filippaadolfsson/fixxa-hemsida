@@ -129,6 +129,23 @@ header .btn{padding:10px 18px;min-height:40px;font-size:14px}
 .cta .btn{width:100%}
 .dbr{display:none}
 }
+.mnav-btn{display:none;align-items:center;justify-content:center;width:44px;height:44px;border-radius:50%;border:0;cursor:pointer;background:var(--soft);color:var(--ink);padding:0;flex:none}
+.hero .mnav-btn{background:rgba(255,255,255,.18);color:#fff}
+.mnav{position:fixed;inset:0;z-index:50;background:#0B0B0C;color:#fff;display:none;flex-direction:column;padding:20px 18px 32px;overflow:auto}
+.mnav.open{display:flex;animation:mnavIn .2s ease-out}
+@keyframes mnavIn{from{opacity:0}to{opacity:1}}
+.mnav-top{display:flex;justify-content:space-between;align-items:center}
+.mnav-top .logo{color:#fff}
+.mnav-close{width:44px;height:44px;border-radius:50%;border:0;background:rgba(255,255,255,.14);color:#fff;cursor:pointer;display:flex;align-items:center;justify-content:center;padding:0}
+.mnav-links{margin-top:48px;display:flex;flex-direction:column}
+.mnav-links a{font-family:Manrope,sans-serif;font-weight:800;font-size:40px;line-height:1.1;letter-spacing:-.04em;text-decoration:none;padding:14px 0;border-bottom:1px solid rgba(255,255,255,.12);display:flex;justify-content:space-between;align-items:center;color:#fff}
+.mnav-links a span{font-size:28px;color:rgba(255,255,255,.4)}
+.mnav-links a[aria-current]{color:#3BD688}
+.mnav .btn{margin-top:auto;width:100%;background:#fff;color:#0B0B0C}
+.mnav-btn:focus-visible,.mnav-close:focus-visible,.mnav a:focus-visible{outline:3px solid #3BD688;outline-offset:2px}
+body.mnav-lock{overflow:hidden}
+@media (max-width:640px){.mnav-btn{display:inline-flex}header nav{gap:10px}}
+@media (prefers-reduced-motion:reduce){.mnav.open{animation:none}}
 </style>
 </head>
 <body>
@@ -291,6 +308,25 @@ header .btn{padding:10px 18px;min-height:40px;font-size:14px}
     timer=setInterval(function(){done++;if(done>=items.length){clearInterval(timer);timer=null}paint()},450);
     paint();
   });
+})();
+</script>
+<script>
+(function(){
+  var nav=document.querySelector('header nav');if(!nav)return;
+  var ic=function(d){return '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="'+d+'"/></svg>'};
+  var b=document.createElement('button');b.type='button';b.className='mnav-btn';b.setAttribute('aria-label','Öppna meny');b.setAttribute('aria-expanded','false');b.setAttribute('aria-controls','mnav');b.innerHTML=ic('M4 7h16M4 12h16M4 17h16');nav.appendChild(b);
+  var links='';[].forEach.call(nav.querySelectorAll('a:not(.btn)'),function(a){links+='<a href="'+a.getAttribute('href')+'"'+(a.hasAttribute('aria-current')?' aria-current="page"':'')+'>'+a.textContent+'<span aria-hidden="true">→</span></a>'});
+  var cta=nav.querySelector('a.btn');
+  var m=document.createElement('div');m.className='mnav';m.id='mnav';m.setAttribute('role','dialog');m.setAttribute('aria-modal','true');m.setAttribute('aria-label','Meny');
+  m.innerHTML='<div class="mnav-top"><a class="logo" href="./" style="text-decoration:none">fixxa</a><button type="button" class="mnav-close" aria-label="Stäng meny">'+ic('M6 6l12 12M18 6 6 18')+'</button></div><div class="mnav-links">'+links+'</div><a class="btn" href="'+(cta?cta.getAttribute('href'):'./#offert')+'">Begär offert</a>';
+  document.body.appendChild(m);
+  var close=m.querySelector('.mnav-close');
+  function set(o){m.classList.toggle('open',o);document.body.classList.toggle('mnav-lock',o);b.setAttribute('aria-expanded',o?'true':'false');(o?close:b).focus()}
+  b.addEventListener('click',function(){set(true)});
+  close.addEventListener('click',function(){set(false)});
+  m.addEventListener('click',function(e){if(e.target.closest&&e.target.closest('a'))set(false)});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape'&&m.classList.contains('open'))set(false)});
+  window.addEventListener('resize',function(){if(window.innerWidth>640&&m.classList.contains('open'))set(false)});
 })();
 </script>
 </body>
