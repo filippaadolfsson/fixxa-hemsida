@@ -1,0 +1,344 @@
+<!doctype html>
+<html lang="sv">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Produkter – Fixxa</title>
+<meta name="description" content="Profilprodukter med er logga: kläder, muggar, väskor, mässmaterial och julgåvor. Vi fixar offert, provbild och leverans.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Fixxa">
+<meta property="og:title" content="Produkter – Fixxa">
+<meta property="og:description" content="Profilprodukter med er logga. En kontakt, en faktura.">
+<meta property="og:image" content="https://filippaadolfsson.github.io/fixxa-hemsida/og-v3.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:url" content="https://filippaadolfsson.github.io/fixxa-hemsida/produkter.html">
+<meta property="og:locale" content="sv_SE">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0B0B0C">
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#0B0B0C;--muted:#55555C;--soft:#F2F1EE;--violet:#4B36D6;--green:#3BD688}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:Inter,system-ui,sans-serif;color:var(--ink);background:#fff;line-height:1.5}
+a{color:inherit}
+h1,h2,h3{font-family:Manrope,sans-serif;font-weight:800;margin:0;letter-spacing:-.05em}
+.wrap{max-width:1280px;margin:0 auto;padding:0 32px}
+.btn{display:inline-flex;align-items:center;justify-content:center;text-decoration:none;font-weight:600;font-size:17px;padding:17px 28px;border-radius:999px;border:0;cursor:pointer;font-family:inherit;min-height:52px}
+.btn-dark{background:var(--ink);color:#fff}.btn-dark:hover{background:#2a2a2e}
+.btn-white{background:#fff;color:var(--ink)}.btn-white:hover{background:#ececec}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(--violet);outline-offset:2px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+header{display:flex;flex-wrap:wrap;gap:16px;align-items:center;justify-content:space-between;padding-top:24px;padding-bottom:24px}
+.logo{font-family:Manrope,sans-serif;font-weight:800;font-size:26px;letter-spacing:-.04em;text-decoration:none}
+nav{display:flex;flex-wrap:wrap;gap:28px;align-items:center;font-size:15px;font-weight:500}
+nav a{text-decoration:none}
+nav a[aria-current]{font-weight:600;border-bottom:2px solid var(--ink);padding-bottom:4px}
+nav .btn{font-size:15px;padding:12px 20px;min-height:44px}
+.h2{font-size:clamp(40px,5vw,64px);line-height:1}
+.lead{margin:12px 0 0;font-size:19px;color:var(--muted)}
+.ph{display:block;width:100%;height:100%;object-fit:cover;mix-blend-mode:multiply}
+
+.hero{display:flex;flex-wrap:wrap;gap:64px;align-items:center;padding-top:48px;padding-bottom:112px}
+.hero>div{flex:1 1 460px;min-width:0}
+.pill{margin:0 0 22px;display:inline-flex;gap:8px;align-items:center;font-size:14px;font-weight:600;background:var(--soft);border-radius:999px;padding:8px 14px}
+.pill i{width:8px;height:8px;border-radius:50%;background:var(--green)}
+.hero h1{font-size:clamp(56px,8vw,96px);line-height:.95;letter-spacing:-.055em}
+.hero p.sub{margin:26px 0 0;max-width:500px;font-size:20px;color:var(--muted)}
+.search{margin-top:36px;max-width:520px;display:flex;align-items:center;gap:12px;background:var(--soft);border-radius:999px;padding:6px 6px 6px 22px}
+.search input{flex:1;min-width:0;font:inherit;font-size:17px;background:transparent;border:0;padding:12px 0;color:var(--ink)}
+.search input:focus{outline:none}
+.search .btn{font-size:16px;padding:12px 22px;min-height:48px}
+.collage{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.collage div{aspect-ratio:1/1;border-radius:36px;overflow:hidden}
+.collage div:nth-child(2){margin-top:48px}.collage div:nth-child(3){margin-top:-48px}
+
+.insp{padding-bottom:120px}
+.insp-grid{margin-top:40px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.card{text-decoration:none;border-radius:40px;padding:32px;min-height:340px;display:flex;flex-direction:column;justify-content:space-between;gap:24px;overflow:hidden;transition:transform .2s ease}
+.card:hover{transform:translateY(-4px)}
+.card.wide{grid-column:span 2;flex-direction:row;align-items:center;padding:40px}
+.card.wide>div:first-child{flex:1 1 0;min-width:0}
+.card .pic{width:140px;height:140px;border-radius:28px;background:#fff;overflow:hidden;flex:none}
+.card.wide .pic{width:260px;height:260px;border-radius:32px}
+.card h3{font-size:30px;line-height:1.05;letter-spacing:-.035em;margin-bottom:8px}
+.card.wide h3{font-size:48px;line-height:1;letter-spacing:-.045em;margin:20px 0 10px}
+.card p{margin:0;font-size:16px}
+.card .go{display:inline-block;margin-top:24px;font-weight:600;padding:14px 22px;border-radius:999px}
+.badge{display:inline-block;font-size:13px;font-weight:600;background:var(--green);color:var(--ink);border-radius:999px;padding:6px 12px}
+.icons{flex:0 0 260px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.icons span{aspect-ratio:1/1;border-radius:24px;background:#fff;display:flex;align-items:center;justify-content:center}
+
+.popular{padding-bottom:120px}
+.row{display:flex;flex-wrap:wrap;gap:16px;align-items:flex-end;justify-content:space-between;margin-bottom:40px}
+.row p{margin:0;font-size:16px;color:var(--muted)}
+.prods{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.prod{display:flex;flex-direction:column;gap:14px}
+.prod .img{aspect-ratio:1/1;border-radius:32px;overflow:hidden}
+.prod b{display:block;font-size:17px;font-weight:600;padding:0 4px}
+.prod small{display:block;font-size:15px;color:var(--muted);padding:0 4px;margin-top:4px}
+.prod button{font:inherit;font-weight:600;font-size:15px;min-height:48px;border-radius:999px;border:0;cursor:pointer;background:var(--ink);color:#fff;margin-top:auto}
+.prod button[aria-pressed="true"]{background:var(--green);color:var(--ink)}
+
+.band{max-width:1376px;margin:0 auto;padding:0 16px 120px}
+.cats{background:var(--soft);border-radius:48px;padding:72px 48px}
+.filter{flex:0 1 360px;min-width:0;display:flex;align-items:center;gap:10px;background:#fff;border-radius:999px;padding:4px 20px}
+.filter input{flex:1;min-width:0;font:inherit;font-size:16px;background:transparent;border:0;padding:12px 0}
+.filter input:focus{outline:none}
+.groups{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:32px}
+.groups button{font:inherit;font-size:15px;font-weight:600;min-height:44px;padding:10px 18px;border-radius:999px;border:0;cursor:pointer;background:#fff;color:var(--ink)}
+.groups button[aria-pressed="true"]{background:var(--ink);color:#fff}
+.cat-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.cat{text-decoration:none;background:#fff;border-radius:28px;padding:22px;min-height:172px;display:flex;flex-direction:column;justify-content:space-between;gap:16px;transition:transform .2s ease}
+.cat:hover{transform:translateY(-4px)}
+.cat .top{display:flex;justify-content:space-between;align-items:flex-start}
+.cat .ic{width:56px;height:56px;border-radius:18px;display:flex;align-items:center;justify-content:center}
+.cat b{display:block;font-family:Manrope,sans-serif;font-weight:800;font-size:20px;letter-spacing:-.02em}
+.cat small{display:block;font-size:14px;line-height:1.45;color:var(--muted);margin-top:4px}
+.empty{display:none;background:#fff;border-radius:28px;padding:40px;text-align:center}
+.empty h3{font-size:28px;letter-spacing:-.03em}
+.empty p{margin:8px 0 20px;color:var(--muted)}
+
+.cta{background:var(--ink);color:#fff;border-radius:48px;padding:88px 64px;text-align:center}
+.cta h2{max-width:900px;margin:0 auto;font-size:clamp(40px,6vw,72px);line-height:.98;letter-spacing:-.055em}
+.cta p{margin:22px auto 0;max-width:520px;font-size:19px;color:rgba(255,255,255,.75)}
+.cta .btn{margin-top:36px}
+footer{display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between;align-items:center;color:var(--muted);font-size:15px;padding-top:24px;padding-bottom:56px}
+footer .logo{color:var(--ink);font-size:24px}
+
+.bar{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);z-index:10;background:var(--ink);color:#fff;border-radius:999px;padding:8px 8px 8px 24px;display:none;gap:16px;align-items:center;box-shadow:0 12px 32px rgba(0,0,0,.18);white-space:nowrap;font-weight:600;font-size:15px}
+.bar.on{display:flex;animation:up .3s ease-out}
+.bar a{text-decoration:none;background:var(--green);color:var(--ink);padding:12px 20px;border-radius:999px}
+@keyframes up{from{opacity:0;transform:translate(-50%,16px)}to{opacity:1;transform:translate(-50%,0)}}
+@media (prefers-reduced-motion:reduce){.card,.cat{transition:none}.card:hover,.cat:hover{transform:none}.bar.on{animation:none}}
+
+@media (max-width:1000px){
+.prods,.cat-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+.insp-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media (max-width:640px){
+.wrap{padding:0 18px}
+header{padding:20px 18px 4px}
+nav a:not(.btn){display:none}
+header .btn{padding:10px 18px;min-height:40px;font-size:14px}
+.logo{font-size:24px}
+.hero{padding-top:24px;padding-bottom:72px;gap:40px}
+.hero h1{font-size:52px}
+.hero p.sub{font-size:17px;margin-top:18px}
+.search{margin-top:28px}
+.collage{gap:10px}.collage div{border-radius:24px}
+.collage div:nth-child(2){margin-top:28px}.collage div:nth-child(3){margin-top:-28px}
+.h2{font-size:36px}
+.lead{font-size:16px}
+.insp,.popular{padding-bottom:72px}
+.insp-grid{grid-template-columns:1fr;margin-top:24px;gap:12px}
+.card,.card.wide{grid-column:auto;flex-direction:column;align-items:flex-start;padding:24px;min-height:0;border-radius:28px}
+.card .pic,.card.wide .pic{width:120px;height:120px;border-radius:22px}
+.card.wide .pic{order:-1}
+.card h3,.card.wide h3{font-size:26px;margin:0 0 6px}
+.card .go{margin-top:16px}
+.icons{display:none}
+.row{margin-bottom:24px}
+.prods{gap:12px}
+.prod .img{border-radius:22px}
+.prod b{font-size:15px}
+.prod small{font-size:13px}
+.prod button{font-size:13px;min-height:44px}
+.band{padding:0 8px 72px}
+.cats{padding:40px 16px;border-radius:32px}
+.filter{flex:1 1 100%}
+.groups{flex-wrap:nowrap;overflow-x:auto;margin:0 -16px 24px;padding:0 16px}
+.groups button{white-space:nowrap;font-size:14px}
+.cat-grid{gap:10px}
+.cat{min-height:0;padding:16px;border-radius:22px;gap:14px}
+.cat .ic{width:44px;height:44px;border-radius:14px}
+.cat .ic svg{width:22px;height:22px}
+.cat b{font-size:16px;hyphens:auto;-webkit-hyphens:auto;overflow-wrap:break-word}
+.cat small{font-size:13px}
+.cta{padding:48px 22px;border-radius:32px}
+.cta p{font-size:16px}
+.cta .btn{width:100%}
+.bar{left:12px;right:12px;bottom:12px;transform:none;justify-content:space-between;padding-left:18px;font-size:14px}
+@keyframes up{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
+}
+</style>
+</head>
+<body>
+
+<header class="wrap">
+<a class="logo" href="./">fixxa</a>
+<nav>
+<a href="./#tjanster">Tjänster</a>
+<a href="produkter.html" aria-current="page">Produkter</a>
+<a href="./#avtalskoll">Avtalskoll</a>
+<a href="./#offert" class="btn btn-dark">Begär offert</a>
+</nav>
+</header>
+
+<main>
+<section class="wrap hero">
+<div>
+<p class="pill"><i></i>26 kategorier · tryck med er logga</p>
+<h1>Produkter</h1>
+<p class="sub">Allt från hoodies och muggar till mässmaterial och julklappar. Ni väljer, vi fixar offert, provbild och leverans.</p>
+<form class="search" id="search" role="search">
+<label for="q1" class="sr">Sök kategori</label>
+<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#55555C" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+<input id="q1" type="search" placeholder="Sök, t.ex. muggar, kepsar, mässa" autocomplete="off">
+<button class="btn btn-dark" type="submit">Sök</button>
+</form>
+</div>
+<div class="collage">
+<div style="background:#FFE4D6"><img class="ph" src="https://static.unpr.io/itemimage/1109/products/400/IMAGE-6aa25de4592de.png" alt="Paxton Puffer Jacket" width="400" height="400"></div>
+<div style="background:#E6E2FF"><img class="ph" src="https://static.unpr.io/itemimage/1109/products/400/IMAGE-6aa25de60a468.png" alt="The Icon Cap, keps" width="400" height="400"></div>
+<div style="background:#DFF5E8"><img class="ph" src="https://static.unpr.io/itemimage/1109/products/400/IMAGE-6a9e88d9c3900.png" alt="Luton Overnighter, väska" width="400" height="400"></div>
+<div style="background:#F7E1F2"><img class="ph" src="https://static.unpr.io/itemimage/1212/products/400/IMAGE-69beef5560145.jpg" alt="Athena flaska i återvunnet stål" width="400" height="400"></div>
+</div>
+</section>
+
+<section class="wrap insp">
+<h2 class="h2">Inspiration</h2>
+<p class="lead">Färdiga idéer för det ni oftast behöver.</p>
+<div class="insp-grid">
+<a class="card wide" href="./?p=Julg%C3%A5vor#offert" style="background:#0B0B0C;color:#fff">
+<div><span class="badge">Säsong</span><h3>Julgåvor 2026</h3><p style="color:rgba(255,255,255,.75);max-width:340px">Presentlådor, termosar och gåvokort som teamet faktiskt uppskattar.</p><span class="go" style="background:#fff;color:#0B0B0C">Se julgåvor</span></div>
+<div class="pic" style="background:#F7E1F2"><img class="ph" src="https://static.unpr.io/itemimage/1302/products/400/IMAGE-66e977a7ad143.jpg" alt="Moviebox, presentlåda med godis och popcorn" loading="lazy"></div>
+</a>
+<a class="card" href="./?p=V%C3%A4lkomstpaket#offert" style="background:#DDF2F3">
+<div class="pic"><img class="ph" src="brace.jpg" alt="Termosmugg till välkomstpaket" loading="lazy"></div>
+<div><h3>Välkomstpaket</h3><p style="color:#0B5F64">Mugg, tröja och flaska. Packat och klart till första dagen.</p></div>
+</a>
+<a class="card" href="./?p=Kick-off#offert" style="background:#FFE4D6">
+<div class="pic"><img class="ph" src="https://static.unpr.io/itemimage/1212/products/400/IMAGE-69beea29d431d.jpg" alt="Medalj i presentask" loading="lazy"></div>
+<div><h3>Kick-off</h3><p style="color:#9A3412">Medaljer, priser och matchande tröjor till hela gänget.</p></div>
+</a>
+<a class="card wide" href="./?p=M%C3%A4ssa#offert" style="background:#E6E2FF">
+<div><h3 style="margin-top:0">Mässa &amp; event</h3><p style="color:#2E2A4A;max-width:360px;font-size:17px">Roll-ups, skyltar och giveaways som får folk att stanna vid montern.</p><span class="go" style="background:#0B0B0C;color:#fff">Planera er mässa</span></div>
+<div class="icons" aria-hidden="true">
+<span><svg width="44" height="44" viewBox="0 0 24 24" fill="none" stroke="#4B36D6" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21V9l9-6 9 6v12M3 21h18M9 21v-6h6v6"/></svg></span>
+<span><svg width="44" height="44" viewBox="0 0 24 24" fill="none" stroke="#4B36D6" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 5h18v10H3zM12 15v6M8 21h8"/></svg></span>
+<span><svg width="44" height="44" viewBox="0 0 24 24" fill="none" stroke="#4B36D6" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 8h14l-1 13H6zM9 8V6a3 3 0 0 1 6 0v2"/></svg></span>
+<span><svg width="44" height="44" viewBox="0 0 24 24" fill="none" stroke="#4B36D6" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20l1-5L16 4l4 4L9 19zM14 6l4 4"/></svg></span>
+</div>
+</a>
+</div>
+</section>
+
+<section class="wrap popular">
+<div class="row"><h2 class="h2">Populärt just nu</h2><p>Lägg till det ni gillar, så skickar vi en offert.</p></div>
+<div class="prods" id="prods"></div>
+</section>
+
+<section id="kategorier" class="band">
+<div class="cats">
+<div class="row" style="margin-bottom:32px">
+<div><h2 class="h2">Alla kategorier</h2><p class="lead" id="count" aria-live="polite"></p></div>
+<div class="filter">
+<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#55555C" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+<label for="q2" class="sr">Filtrera kategorier</label>
+<input id="q2" type="search" placeholder="Filtrera" autocomplete="off">
+</div>
+</div>
+<div class="groups" id="groups"></div>
+<div class="cat-grid" id="cats"></div>
+<div class="empty" id="empty"><h3>Hittade inget på det.</h3><p>Vi har fler leverantörer än det som syns här. Berätta vad ni söker.</p><a class="btn btn-dark" href="./#offert">Fråga oss</a></div>
+</div>
+</section>
+
+<section class="band">
+<div class="cta">
+<h2>Hittar ni inte det ni letar efter?</h2>
+<p>Säg vad ni behöver, så letar vi upp det hos våra leverantörer. Svar inom en arbetsdag.</p>
+<a class="btn btn-white" href="./#offert">Skicka en förfrågan</a>
+</div>
+</section>
+</main>
+
+<footer class="wrap">
+<div class="logo">fixxa</div>
+<div>Stockholm · [E-POST] · [TELEFON]</div>
+</footer>
+
+<div class="bar" id="bar" role="status"><span id="bar-text"></span><a id="bar-link" href="./#offert">Skicka förfrågan</a></div>
+
+<script>
+(function(){
+  var pal=[['#FFE4D6','#9A3412'],['#E6E2FF','#3A2BB0'],['#DFF5E8','#13643F'],['#F7E1F2','#8A1F77'],['#FDE1EA','#9D1D4B'],['#DDF2F3','#0B5F64'],['#FFF2D6','#7A4D00'],['#E1EEFF','#0B4F8A']];
+  var K='Kläder och väskor',T='Kontor och teknik',H='Hem, mat och gåvor',E='Event och fritid';
+  var data=[
+    ['Textil','T-shirts, hoodies och jackor',K,'M8 3 3 6l2 4 3-1v12h8V9l3 1 2-4-5-3a4 4 0 0 1-8 0z'],
+    ['Kepsar & Mössor','Broderat eller tryckt',K,'M4 16a8 8 0 0 1 16 0M2 16h20M12 8V6'],
+    ['Väskor','Ryggsäckar, weekendbagar',K,'M6 9a6 6 0 0 1 12 0v11H6zM9 5V3h6v2M9 14h6'],
+    ['Kassar & Påsar','Tygkassar och papperspåsar',K,'M5 8h14l-1 13H6zM9 8V6a3 3 0 0 1 6 0v2'],
+    ['Paraplyer','Stora, små och stormsäkra',K,'M3 12a9 9 0 0 1 18 0zM12 12v7a2 2 0 0 1-4 0'],
+    ['Klockor','Armbandsur och väggklockor',K,'M3 12a9 9 0 1 0 18 0a9 9 0 1 0-18 0M12 7v5l3 2'],
+    ['Reflexer','Syns i mörkret',K,'M12 3l2.5 6.5L21 12l-6.5 2.5L12 21l-2.5-6.5L3 12l6.5-2.5z'],
+    ['Yrkesprodukter','Arbetskläder och skydd',K,'M3 17h18M5 17v-3a7 7 0 0 1 14 0v3M10 7v4M14 7v4'],
+    ['Kontor','Anteckningsböcker och skrivbord',T,'M3 8h18v12H3zM8 8V5h8v3M3 13h18'],
+    ['Pennor','Från kulspets till lyx',T,'M4 20l1-5L16 4l4 4L9 19zM14 6l4 4'],
+    ['Mobil & Tablet','Laddare, skal och ställ',T,'M7 3h10v18H7zM11 18h2'],
+    ['USB & Data','Minnen, kablar och hubbar',T,'M9 3h6v6H9zM7 9h10v8a5 5 0 0 1-10 0z'],
+    ['Trycksaker','Visitkort, foldrar och dekaler',T,'M6 3h9l4 4v14H6zM15 3v4h4M9 12h7M9 16h7'],
+    ['Nyckelringar','Små saker som följer med',T,'M15 4a5 5 0 1 0 0 10a5 5 0 1 0 0-10M11.5 12.5 4 20M7 17l2 2'],
+    ['Muggar & Glas','Muggar, termosar och flaskor',H,'M4 8h12v9a3 3 0 0 1-3 3H7a3 3 0 0 1-3-3zM16 10h2a2 2 0 0 1 0 4h-2'],
+    ['Hem & Hushåll','Kök, filtar och inredning',H,'M3 11l9-7 9 7M5 10v10h14V10'],
+    ['Mat & Godis','Choklad, kakor och delikatesser',H,'M8 12a4 4 0 1 0 8 0a4 4 0 1 0-8 0M8 12 4 9v6zM16 12l4-3v6z'],
+    ['Gåvokort','Låt mottagaren välja själv',H,'M3 7h18v12H3zM3 11h18M12 7v12'],
+    ['Hälsa & Säkerhet','Första hjälpen och handsprit',H,'M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6zM12 9v6M9 12h6'],
+    ['Verktyg','Multiverktyg och lampor',H,'M14 6a4 4 0 0 0 5 5l-9 9a2 2 0 0 1-3-3l9-9a4 4 0 0 0-2-2z'],
+    ['Event & Mässa','Monter, roll-ups och giveaways',E,'M3 21V9l9-6 9 6v12M3 21h18M9 21v-6h6v6'],
+    ['Skyltar & Dekaler','Beachflaggor och stickers',E,'M3 5h18v10H3zM12 15v6M8 21h8'],
+    ['Sport & Fritid','Bollar, flaskor och träning',E,'M3 12a9 9 0 1 0 18 0a9 9 0 1 0-18 0M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18'],
+    ['Golf','Bollar, handdukar och tees',E,'M6 21V3l10 4-10 4M3 21h10'],
+    ['Resa','Resväskor och nackkuddar',E,'M5 8h14v12H5zM9 8V5h6v3M9 12v4M15 12v4'],
+    ['Övrigt','Allt det andra',E,'M5 5h4v4H5zM15 5h4v4h-4zM5 15h4v4H5zM15 15h4v4h-4z']
+  ];
+  var esc=function(s){return s.replace(/&/g,'&amp;').replace(/</g,'&lt;')};
+  var q='',group='Alla',grid=document.getElementById('cats'),q1=document.getElementById('q1'),q2=document.getElementById('q2');
+  function render(){
+    var t=q.trim().toLowerCase(),n=0,h='';
+    data.forEach(function(c,i){
+      if(group!=='Alla'&&c[2]!==group)return;
+      if(t&&(c[0]+' '+c[1]).toLowerCase().indexOf(t)===-1)return;
+      var p=pal[i%pal.length];n++;
+      h+='<a class="cat" href="./?p='+encodeURIComponent(c[0])+'#offert"><span class="top"><span class="ic" style="background:'+p[0]+'"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="'+p[1]+'" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="'+c[3]+'"/></svg></span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#B9B6AE" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></span><span><b>'+esc(c[0])+'</b><small>'+esc(c[1])+'</small></span></a>';
+    });
+    grid.innerHTML=h;
+    document.getElementById('empty').style.display=n?'none':'block';
+    document.getElementById('count').textContent=n===data.length?data.length+' kategorier att välja bland.':'Visar '+n+' av '+data.length+' kategorier.';
+  }
+  var gbox=document.getElementById('groups');
+  ['Alla',K,T,H,E].forEach(function(g){
+    var b=document.createElement('button');b.type='button';b.textContent=g;b.setAttribute('aria-pressed',g===group?'true':'false');
+    b.addEventListener('click',function(){group=g;[].forEach.call(gbox.children,function(x){x.setAttribute('aria-pressed',x===b?'true':'false')});render()});
+    gbox.appendChild(b);
+  });
+  q2.addEventListener('input',function(){q=q2.value;q1.value=q;render()});
+  q1.addEventListener('input',function(){q=q1.value;q2.value=q;render()});
+  document.getElementById('search').addEventListener('submit',function(e){e.preventDefault();q=q1.value;q2.value=q;render();document.getElementById('kategorier').scrollIntoView()});
+  render();
+
+  var prods=[['dean.jpg','Dean Crewneck Sweatshirt','från 549 kr','#FFE4D6'],['brace.jpg','Brace termosmugg 350 ml','från 81,50 kr','#E6E2FF'],['redding.jpg','Redding Vest','från 999 kr','#DFF5E8'],['camelbak.jpg','CamelBak Horizon termos','Pris på förfrågan','#F7E1F2']];
+  var picked={},pbox=document.getElementById('prods'),bar=document.getElementById('bar');
+  function update(){
+    var names=prods.filter(function(p){return picked[p[1]]}).map(function(p){return p[1]});
+    bar.classList.toggle('on',names.length>0);
+    document.getElementById('bar-text').textContent=names.length===1?'1 produkt i er förfrågan':names.length+' produkter i er förfrågan';
+    document.getElementById('bar-link').href='./?p='+encodeURIComponent(names.join(', '))+'#offert';
+  }
+  prods.forEach(function(p){
+    var d=document.createElement('div');d.className='prod';
+    d.innerHTML='<div class="img" style="background:'+p[3]+'"><img class="ph" src="'+p[0]+'" alt="'+esc(p[1])+'" loading="lazy" width="400" height="400"></div><div><b>'+esc(p[1])+'</b><small>'+esc(p[2])+'</small></div><button type="button" aria-pressed="false">Lägg till i förfrågan</button>';
+    var b=d.querySelector('button');
+    b.addEventListener('click',function(){picked[p[1]]=!picked[p[1]];b.setAttribute('aria-pressed',picked[p[1]]?'true':'false');b.textContent=picked[p[1]]?'✓ Tillagd':'Lägg till i förfrågan';update()});
+    pbox.appendChild(d);
+  });
+})();
+</script>
+</body>
+</html>

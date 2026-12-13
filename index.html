@@ -175,6 +175,7 @@ header .btn{padding:10px 18px;min-height:40px;font-size:14px}
 <div class="logo">fixxa</div>
 <nav>
 <a href="#tjanster">Tjänster</a>
+<a href="produkter.html">Produkter</a>
 <a href="#avtalskoll">Avtalskoll</a>
 <a href="#sa-funkar-det">Så funkar det</a>
 <a href="#offert" class="btn btn-white">Begär offert</a>
@@ -276,7 +277,7 @@ header .btn{padding:10px 18px;min-height:40px;font-size:14px}
 <div class="chips" id="chips"></div>
 <input type="hidden" name="Tjänster" id="tjanster-val">
 </fieldset>
-<label>Beskriv vad ni behöver<textarea name="Beskrivning" rows="3" placeholder="T.ex. 60 hoodies med broderad logga till kick-off i mars"></textarea></label>
+<label>Beskriv vad ni behöver<textarea id="beskrivning" name="Beskrivning" rows="3" placeholder="T.ex. 60 hoodies med broderad logga till kick-off i mars"></textarea></label>
 <div class="two">
 <label>När behöver ni det?<input type="text" name="När" placeholder="Datum eller vecka"></label>
 <label>Företag<input type="text" name="Företag" autocomplete="organization"></label>
@@ -310,6 +311,7 @@ header .btn{padding:10px 18px;min-height:40px;font-size:14px}
     b.addEventListener('click',function(){b.setAttribute('aria-pressed',b.getAttribute('aria-pressed')==='true'?'false':'true');sync()});
     box.appendChild(b);
   });
+  try{var pq=new URLSearchParams(location.search).get('p');if(pq){document.getElementById('beskrivning').value='Intresserad av: '+pq;var pb=box.children[1];if(pb){pb.setAttribute('aria-pressed','true');sync()}}}catch(e){}
   var form=document.getElementById('offertform'), thanks=document.getElementById('thanks');
   form.addEventListener('submit',function(e){
     e.preventDefault();
