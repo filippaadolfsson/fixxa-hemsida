@@ -81,7 +81,17 @@ form .btn{align-self:flex-start}
 footer{border-top:1px solid #DEDCD5}
 footer .wrap{padding-top:40px;padding-bottom:40px;display:flex;flex-wrap:wrap;gap:24px;justify-content:space-between;align-items:center;font-size:15px;color:var(--muted)}
 footer .logo{font-size:22px;color:var(--ink)}
-@media (max-width:600px){.wrap,.form-wrap{padding-left:20px;padding-right:20px}form,.thanks{padding:24px}.hero-card{left:12px}nav{gap:18px}}
+@media (max-width:600px){.wrap,.form-wrap{padding-left:16px;padding-right:16px}.hero-card{left:12px}nav{gap:18px}
+.form-wrap{padding-top:64px;padding-bottom:64px}
+form,.thanks{padding:20px;gap:20px;border-radius:20px}
+legend{font-size:16px;margin-bottom:10px}
+.chips{gap:8px}
+.chip{font-size:14px;padding:0 14px;min-height:40px;border-width:1px}
+label{font-size:15px;gap:6px}
+input,textarea{font-size:16px;padding:12px;border-radius:10px}
+textarea{min-height:96px}
+.fields{gap:14px}
+form .btn{align-self:stretch;text-align:center}}
 </style>
 </head>
 <body>
@@ -155,7 +165,7 @@ footer .logo{font-size:22px;color:var(--ink)}
 <input type="hidden" name="Tjänster" id="tjanster-val">
 </fieldset>
 <label>Beskriv vad ni behöver
-<textarea name="Beskrivning" rows="4" placeholder="T.ex. 60 hoodies med broderad logga till kick-off i mars"></textarea>
+<textarea name="Beskrivning" rows="3" placeholder="T.ex. 60 hoodies med broderad logga till kick-off i mars"></textarea>
 </label>
 <div class="fields">
 <label>När behöver ni det?<input type="text" name="När" placeholder="Datum eller vecka"></label>
