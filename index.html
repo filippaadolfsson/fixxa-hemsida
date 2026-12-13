@@ -4,204 +4,273 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Fixxa – allt ert företag behöver</title>
-<meta name="description" content="Företagskläder, profilprodukter, events, mässor, resor och marknadsföring i Stockholm. Ni berättar vad ni behöver, vi fixar resten.">
+<meta name="description" content="Kläder, profilprodukter, events, mässor och resor för företag i Stockholm. En kontakt, en faktura.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
-:root{--ink:#15151A;--ground:#F6F5F1;--accent:#FF5A1F;--muted:#3D3C39;--soft:#6B6A66;--line:#CFCDC6}
+:root{--ink:#0B0B0C;--muted:#55555C;--soft:#F2F1EE;--lilac:#E6E2FF;--violet:#4B36D6;--green:#3BD688}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
-body{margin:0;background:var(--ground);color:var(--ink);font-family:'DM Sans',system-ui,sans-serif;line-height:1.5}
-a{color:var(--ink)}a:hover{color:#B83A0C}
-h1,h2,h3{font-family:'Bricolage Grotesque',sans-serif;letter-spacing:-0.02em;margin:0}
-.wrap{max-width:1240px;margin:0 auto;padding:0 32px}
-.btn{display:inline-block;text-decoration:none;font-weight:600;font-size:17px;padding:16px 28px;border-radius:999px;border:0;cursor:pointer;font-family:inherit}
-.btn-accent{background:var(--accent);color:var(--ink)}
-.btn-accent:hover{background:#ff7240;color:var(--ink)}
-.btn-dark{background:var(--ink);color:var(--ground)}
-.btn-dark:hover{background:#2c2c33;color:var(--ground)}
-.btn-line{border:1.5px solid var(--ink);padding:14.5px 26px}
-header .wrap{display:flex;flex-wrap:wrap;gap:16px;align-items:center;justify-content:space-between;padding-top:24px;padding-bottom:24px}
-.logo{font-family:'Bricolage Grotesque',sans-serif;font-weight:700;font-size:28px;letter-spacing:-0.02em}
-.logo span{color:var(--accent)}
+body{margin:0;font-family:Inter,system-ui,sans-serif;color:var(--ink);background:#fff;line-height:1.5}
+a{color:inherit}
+h1,h2,h3,.display{font-family:Manrope,sans-serif;font-weight:800;margin:0;letter-spacing:-.05em}
+.wrap{max-width:1280px;margin:0 auto;padding:0 32px}
+.btn{display:inline-flex;align-items:center;justify-content:center;text-decoration:none;font-weight:600;font-size:17px;padding:17px 28px;border-radius:999px;border:0;cursor:pointer;font-family:inherit;min-height:52px}
+.btn-dark{background:var(--ink);color:#fff}.btn-dark:hover{background:#2a2a2e}
+.btn-white{background:#fff;color:var(--ink)}.btn-white:hover{background:#ececec}
+.btn-ghost{background:rgba(255,255,255,.16);color:#fff;border:1px solid rgba(255,255,255,.55)}.btn-ghost:hover{background:rgba(255,255,255,.26)}
+.btn:focus-visible,.chip:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid var(--violet);outline-offset:2px}
+@keyframes fxIn{from{opacity:0;transform:translateY(.3em)}to{opacity:1;transform:none}}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes pop{0%{transform:scale(.6);opacity:0}70%{transform:scale(1.08);opacity:1}100%{transform:scale(1)}}
+.fx{display:inline-block;animation:fxIn .45s ease-out}
+@media (prefers-reduced-motion:reduce){.fx,.spinner,.yes{animation:none!important}}
+
+.hero{position:relative;min-height:760px;display:flex;flex-direction:column;color:#fff;overflow:hidden;background:#3A2F28}
+.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.hero::after{content:"";position:absolute;inset:0;background:rgba(11,11,12,.38)}
+.hero>*:not(img){position:relative;z-index:1}
+header{display:flex;flex-wrap:wrap;gap:16px;align-items:center;justify-content:space-between;padding-top:24px;padding-bottom:24px;width:100%}
+.logo{font-family:Manrope,sans-serif;font-weight:800;font-size:26px;letter-spacing:-.04em}
 nav{display:flex;flex-wrap:wrap;gap:28px;align-items:center;font-size:15px;font-weight:500}
 nav a{text-decoration:none}
-nav .btn{font-size:15px;padding:12px 20px}
-.hero{display:flex;flex-wrap:wrap;gap:56px;align-items:center;padding-top:72px;padding-bottom:96px}
-.hero-text{flex:999 1 520px;min-width:0}
-.eyebrow{margin:0 0 20px;font-size:14px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--soft)}
-.hero h1{font-size:clamp(44px,6vw,72px);line-height:1.02;letter-spacing:-0.03em}
-.hero h1 .fx-word{color:var(--accent)}
-.lead{margin:28px 0 0;font-size:20px;line-height:1.55;color:var(--muted);max-width:560px}
-.ctas{margin-top:40px;display:flex;flex-wrap:wrap;gap:14px}
-.hero-media{flex:1 1 380px;min-width:0;position:relative}
-.hero-img{width:100%;height:auto;aspect-ratio:4/5;border-radius:28px;background:#EFE6D8;object-fit:cover;display:block}
-.hero-card{position:absolute;left:-24px;bottom:32px;width:300px;max-width:80%;background:#fff;border-radius:20px;padding:20px;box-shadow:0 12px 32px rgba(21,21,26,.12)}
-.hero-card p{margin:8px 0 0;font-size:14px;color:var(--soft)}
-@keyframes fxIn{from{opacity:0;transform:translateY(.4em)}to{opacity:1;transform:none}}
-.fx-word{display:inline-block;animation:fxIn .45s ease-out}
-@media (prefers-reduced-motion:reduce){.fx-word{animation:none}}
-.order{background:#fff;border-radius:20px;padding:24px}
-.order.dark{background:var(--ink);color:var(--ground)}
-.order.offset{margin-left:32px}
-.order-top{display:flex;justify-content:space-between;gap:12px;align-items:center;font-weight:600}
-.order p{margin:8px 0 0;font-size:14px;color:var(--soft)}
-.order.dark p{color:#B9B8B3}
-.pill{font-size:13px;font-weight:600;padding:6px 12px;border-radius:999px;white-space:nowrap}
-section{scroll-margin-top:16px}
-.white{background:#fff;padding:96px 0}
-h2{font-size:clamp(34px,4vw,48px);line-height:1.1}
-.sub{margin:16px 0 48px;font-size:18px;color:var(--muted);max-width:620px}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px}
-.card{background:var(--ground);border-radius:20px;padding:28px}
-.card h3{font-size:22px}
-.card p{margin:10px 0 0;font-size:15px;line-height:1.55;color:var(--muted)}
-.card-cta{background:var(--accent);grid-column:1/-1;display:flex;flex-wrap:wrap;gap:20px;align-items:center;justify-content:space-between}
-.card-cta h3{font-size:28px}
-.card-cta p{color:var(--ink);font-size:16px}
-.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:40px}
-.num{font-family:'Bricolage Grotesque',sans-serif;font-size:56px;font-weight:700;color:var(--accent);line-height:1}
-.steps h3{margin:16px 0 8px;font-size:22px;font-family:'DM Sans',sans-serif;letter-spacing:0}
-.steps p{margin:0;font-size:16px;line-height:1.55;color:var(--muted)}
-.form-wrap{max-width:880px;margin:0 auto;padding:96px 32px}
-form,.thanks{background:#fff;border-radius:24px;padding:40px;display:flex;flex-direction:column;gap:24px}
-fieldset{border:0;margin:0;padding:0}
-legend{font-weight:600;margin-bottom:12px}
-.chips{display:flex;flex-wrap:wrap;gap:10px}
-.chip{font:inherit;font-size:15px;font-weight:500;min-height:44px;padding:10px 18px;border-radius:999px;border:1.5px solid transparent;background:var(--c-bg);color:var(--c-fg);cursor:pointer;line-height:1.25}
-.chip:hover{border-color:var(--c-sbg)}
-.chip[aria-pressed="true"]{background:var(--c-sbg);border-color:var(--c-sbg);color:var(--c-sfg)}
-.chip[aria-pressed="true"]::before{content:"\2713\00a0"}
-label{display:flex;flex-direction:column;gap:8px;font-weight:600}
-input,textarea{font:inherit;font-weight:400;border:1.5px solid var(--line);border-radius:12px;padding:14px;background:#fff;color:var(--ink)}
-input:focus,textarea:focus,.chip:focus-visible,.btn:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
-textarea{resize:vertical}
-.fields{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px}
-form .btn{align-self:flex-start}
-.thanks{display:none}
-footer{border-top:1px solid #DEDCD5}
-footer .wrap{padding-top:40px;padding-bottom:40px;display:flex;flex-wrap:wrap;gap:24px;justify-content:space-between;align-items:center;font-size:15px;color:var(--muted)}
-footer .logo{font-size:22px;color:var(--ink)}
-@media (max-width:600px){.wrap,.form-wrap{padding-left:16px;padding-right:16px}.hero-card{left:12px}nav{gap:18px}
-.form-wrap{padding-top:64px;padding-bottom:64px}
-form,.thanks{padding:20px;gap:20px;border-radius:20px}
-legend{font-size:16px;margin-bottom:10px}
+nav .btn{font-size:15px;padding:12px 20px;min-height:44px}
+.hero-body{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:40px 24px 96px}
+.hero h1{font-size:clamp(52px,8vw,104px);line-height:.95;letter-spacing:-.055em;max-width:1100px}
+.hero p{margin:28px 0 0;max-width:540px;font-size:20px;color:rgba(255,255,255,.92)}
+.ctas{margin-top:36px;display:flex;flex-wrap:wrap;gap:12px;justify-content:center}
+
+.split{display:flex;flex-wrap:wrap;gap:64px;align-items:center;padding-top:120px;padding-bottom:96px}
+.split>div{flex:1 1 420px;min-width:0}
+.h2{font-size:clamp(40px,5vw,64px);line-height:1}
+.lead{margin:22px 0 0;font-size:19px;color:var(--muted);max-width:460px}
+.orders{background:var(--soft);border-radius:40px;padding:40px;display:flex;flex-direction:column;gap:12px}
+.order{background:#fff;border-radius:22px;padding:18px 20px;display:flex;gap:14px;align-items:center}
+.order .sw{width:44px;height:44px;border-radius:14px;flex:none}
+.order div{flex:1;min-width:0}.order p{margin:0}.order .sub{font-size:14px;color:var(--muted);margin-top:2px}
+.tag{font-size:13px;font-weight:600;padding:6px 12px;border-radius:999px;white-space:nowrap}
+.toast{align-self:flex-end;margin-top:8px;background:var(--ink);color:#fff;border-radius:18px;padding:14px 18px;display:flex;gap:10px;align-items:center;font-size:15px;font-weight:600}
+.dot{width:24px;height:24px;border-radius:50%;background:var(--green);color:var(--ink);display:inline-flex;align-items:center;justify-content:center;font-size:13px;flex:none}
+
+.services{padding-bottom:120px}
+.services .h2{margin-bottom:40px}
+.tiles{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.tile{border-radius:32px;padding:28px;min-height:240px;display:flex;flex-direction:column;justify-content:space-between}
+.tile .n{font-family:Manrope,sans-serif;font-weight:800;font-size:15px}
+.tile h3{font-size:26px;line-height:1.05;letter-spacing:-.03em;margin-bottom:8px}
+.tile p{margin:0;font-size:15px;color:#3A3A40}
+.more{margin-top:16px;background:var(--ink);color:#fff;border-radius:32px;padding:28px 32px;display:flex;flex-wrap:wrap;gap:16px;align-items:center;justify-content:space-between}
+.more h3{font-size:30px;letter-spacing:-.04em}
+
+.band{max-width:1376px;margin:0 auto;padding:0 16px 120px}
+.panel{border-radius:48px;padding:72px 64px;display:flex;flex-wrap:wrap;gap:64px;align-items:center}
+.panel>.txt{flex:1 1 420px;min-width:0}
+.pill{display:inline-block;font-size:14px;font-weight:600;background:#fff;border-radius:999px;padding:8px 14px;margin:0 0 18px}
+.phone{flex:0 1 380px;min-width:0;margin:0 auto;background:var(--ink);border-radius:48px;padding:12px;width:100%;max-width:380px}
+.screen{background:#fff;border-radius:38px;min-height:500px;padding:28px 24px;display:flex;flex-direction:column}
+.screen .top{margin:0 0 20px;text-align:center;font-size:13px;font-weight:600;color:var(--muted)}
+.stage{flex:1;display:none;flex-direction:column;justify-content:center;gap:16px;text-align:center}
+.stage.on{display:flex}
+.up{width:80px;height:80px;margin:0 auto;border-radius:26px;background:var(--lilac);display:flex;align-items:center;justify-content:center}
+.file{background:var(--soft);border-radius:18px;padding:14px 16px;display:flex;gap:12px;align-items:center;text-align:left;font-weight:600;font-size:15px}
+.file span{width:36px;height:44px;border-radius:8px;background:var(--lilac);color:var(--violet);font-size:11px;font-weight:700;display:flex;align-items:center;justify-content:center;flex:none}
+.steps{display:flex;flex-direction:column;gap:18px;text-align:left;margin-top:8px}
+.step{display:flex;gap:14px;align-items:center;font-weight:500}
+.ind{width:28px;height:28px;border-radius:50%;border:3px solid #E5E3DE;flex:none;display:flex;align-items:center;justify-content:center;font-size:14px}
+.step.active .ind{border-top-color:var(--violet);animation:spin 1s linear infinite}
+.step.done .ind{background:var(--green);border-color:var(--green);color:var(--ink)}
+.yes{width:120px;height:120px;margin:0 auto;border-radius:50%;background:var(--green);display:flex;align-items:center;justify-content:center;font-family:Manrope,sans-serif;font-weight:800;font-size:32px;letter-spacing:-.03em;animation:pop .5s ease-out}
+.note{margin:14px 0 0;text-align:center;font-size:13px;color:var(--muted)}
+
+.statement{text-align:center;padding-bottom:120px}
+.statement p{margin:0;font-size:clamp(56px,9vw,120px);line-height:.92;letter-spacing:-.06em}
+.statement span{color:#B9B6AE}
+
+.how{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;padding-bottom:120px}
+.how div{background:var(--soft);border-radius:32px;padding:32px}
+.how b{display:inline-flex;width:44px;height:44px;border-radius:50%;background:var(--ink);color:#fff;align-items:center;justify-content:center}
+.how h3{margin:24px 0 8px;font-size:24px;letter-spacing:-.03em}
+.how p{margin:0;font-size:16px;color:var(--muted)}
+
+.form-panel{background:var(--soft)}
+form,.thanks{flex:1.4 1 480px;min-width:0;background:#fff;border-radius:32px;padding:32px;display:flex;flex-direction:column;gap:18px}
+.thanks{display:none;justify-content:center;text-align:center}
 .chips{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
-.chip{font-size:14px;padding:6px 10px;min-height:44px;border-radius:14px;border-width:1px;display:flex;align-items:center;justify-content:center;text-align:center}
-label{font-size:15px;gap:6px}
-input,textarea{font-size:16px;padding:12px;border-radius:10px}
-textarea{min-height:96px}
-.fields{gap:14px}
-form .btn{align-self:stretch;text-align:center}}
+.chip{font:inherit;font-size:15px;font-weight:500;min-height:48px;padding:10px 16px;border-radius:999px;border:0;cursor:pointer;background:var(--c-bg);color:var(--c-fg);line-height:1.25}
+.chip[aria-pressed="true"]{background:var(--c-on);color:#fff}
+.chip[aria-pressed="true"]::before{content:"\2713\00a0"}
+label{display:flex;flex-direction:column;gap:8px;font-size:14px;font-weight:600}
+input,textarea{font:inherit;font-size:16px;font-weight:400;background:var(--soft);border:0;border-radius:18px;padding:14px 16px;color:var(--ink)}
+textarea{resize:vertical;min-height:96px}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+footer{display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between;align-items:center;color:var(--muted);font-size:15px;padding-top:24px;padding-bottom:56px}
+footer .logo{color:var(--ink);font-size:24px}
+
+@media (max-width:1000px){.tiles{grid-template-columns:repeat(2,minmax(0,1fr))}.how{grid-template-columns:1fr}}
+@media (max-width:640px){
+.wrap{padding:0 18px}
+nav a:not(.btn){display:none}
+.hero{min-height:640px}
+.hero p{font-size:17px}
+.ctas .btn{width:100%}
+.split{padding-top:72px;padding-bottom:64px;gap:36px}
+.orders{padding:16px;border-radius:28px}
+.order{padding:14px}
+.tag{font-size:12px;padding:5px 10px}
+.tiles{gap:10px}
+.tile{min-height:180px;padding:20px;border-radius:24px}
+.tile h3{font-size:20px}
+.tile p{font-size:14px}
+.services,.statement,.how{padding-bottom:72px}
+.band{padding:0 8px 72px}
+.panel{padding:40px 20px;border-radius:32px;gap:36px}
+form,.thanks{padding:20px;border-radius:24px}
+.chip{font-size:14px;min-height:44px;padding:8px 10px;border-radius:16px}
+.two{grid-template-columns:1fr}
+form .btn{width:100%}
+}
 </style>
 </head>
 <body>
 
-<header>
-<div class="wrap">
-<div class="logo">Fixxa<span>.</span></div>
+<section class="hero">
+<img src="hero-kickoff.webp" width="1440" height="810" alt="Kick-off i en Stockholmslokal i kvällsljus med gäster i orange t-shirts, dukat långbord och DJ">
+<header class="wrap">
+<div class="logo">fixxa</div>
 <nav>
 <a href="#tjanster">Tjänster</a>
+<a href="#avtalskoll">Avtalskoll</a>
 <a href="#sa-funkar-det">Så funkar det</a>
-<a href="#offert" class="btn btn-dark">Begär offert</a>
+<a href="#offert" class="btn btn-white">Begär offert</a>
 </nav>
-</div>
 </header>
+<div class="hero-body">
+<h1 aria-label="Allt ert företag behöver, vill ha, längtar efter, saknar och önskar"><span aria-hidden="true">Allt ert företag<br><span class="fx" id="hero-word">behöver</span></span></h1>
+<p>Kläder, profilprodukter, events, mässor och resor. En kontakt, en faktura.</p>
+<div class="ctas">
+<a href="#offert" class="btn btn-white">Skicka en förfrågan</a>
+<a href="#avtalskoll" class="btn btn-ghost">Jämför ert avtal</a>
+</div>
+</div>
+</section>
 
 <main>
-<div class="wrap hero">
-<div class="hero-text">
-<p class="eyebrow">Stockholm · för företag</p>
-<h1 aria-label="Allt ert företag behöver, vill ha, längtar efter, saknar och önskar"><span aria-hidden="true">Allt ert företag<br><span class="fx-word" id="hero-word">behöver</span></span></h1>
-<p class="lead">Företagskläder, profilprodukter, events, mässor, resor och marknadsföring. Ni berättar vad ni behöver, vi fixar resten. Inga fler leverantörer att jaga.</p>
-<div class="ctas">
-<a href="#offert" class="btn btn-accent">Skicka en förfrågan</a>
-<a href="#tjanster" class="btn btn-line">Se vad vi fixar</a>
+<section class="wrap split">
+<div>
+<h2 class="h2">Alla beställningar. En vy.</h2>
+<p class="lead">Vi håller koll på allt ni beställt via oss, från offert till leverans, och ni får besked när något är klart.</p>
+<a href="#offert" class="btn btn-dark" style="margin-top:32px">Kom igång</a>
 </div>
+<div class="orders" aria-hidden="true">
+<div class="order"><span class="sw" style="background:#FFE4D6"></span><div><p><b>60 hoodies med logga</b></p><p class="sub">Kick-off, mars</p></div><span class="tag" style="background:#DFF5E8;color:#13643F">Levererad</span></div>
+<div class="order"><span class="sw" style="background:#E6E2FF"></span><div><p><b>Mässmonter + roll-ups</b></p><p class="sub">Mässa i Stockholm</p></div><span class="tag" style="background:#FFF2D6;color:#7A4D00">På väg</span></div>
+<div class="order"><span class="sw" style="background:#DDF2F3"></span><div><p><b>Välkomstpaket × 12</b></p><p class="sub">Nyanställda Q1</p></div><span class="tag" style="background:#0B0B0C;color:#fff">Beställ igen</span></div>
+<div class="toast"><span class="dot">✓</span>Offert godkänd</div>
 </div>
-<div class="hero-media">
-<img class="hero-img" src="hero.webp" width="800" height="1000" alt="Profilprodukter som Fixxa fixar: hoodie, tygkasse, flaska, presentlåda, visitkort, mugg, flygbiljett, discokula, namnbricka, tvål, papper och anteckningsbok">
-<div class="hero-card"><div class="order-top"><span>Kick-off, 40 personer</span><span class="pill" style="background:#DDF3E4;color:#1D5B33">Klart</span></div><p>Lokal, mat, DJ och tröjor med logga</p></div>
-</div>
-</div>
+</section>
 
-<section id="tjanster" class="white">
-<div class="wrap">
-<h2 aria-label="Vi fixar kläder, merch, resor, visitkort, tryck, hemsidor, julklappar och mycket mer"><span aria-hidden="true">Vi fixar <span class="fx-word" id="fx-word" style="color:#E8501A">kläder</span></span></h2>
-<p class="sub">Här är det de flesta frågar efter. Men listan tar inte slut här: hör av er med det ni behöver.</p>
-<div class="grid">
-<div class="card"><h3>Företagskläder</h3><p>Tröjor, jackor och arbetskläder med er logga, tryckt eller broderad.</p></div>
-<div class="card"><h3>Profilprodukter</h3><p>Muggar, flaskor, påsar, pennor och presenter till kunder och personal.</p></div>
-<div class="card"><h3>Mässor</h3><p>Monter, roll-ups, tryck och giveaways. Allt på plats till rätt dag.</p></div>
-<div class="card"><h3>Events och kick-offs</h3><p>Lokal, mat, musik och profilering, från idé till sista gästen.</p></div>
-<div class="card"><h3>Visitkort och tryck</h3><p>Visitkort, broschyrer, skyltar och allt annat som ska tryckas.</p></div>
-<div class="card"><h3>Välkomstpaket</h3><p>Färdiga paket till nyanställda, redo att beställas om och om igen.</p></div>
-<div class="card"><h3>Marknadsföring</h3><p>Kampanjer, innehåll, sociala medier och varumärke, när ni behöver en hand med att synas.</p></div>
-<div class="card"><h3>Städ- och hygienartiklar</h3><p>Papper, tvål, rengöringsmedel och förbrukningsvaror till kontoret, levererat löpande.</p></div>
-<div class="card card-cta">
-<div><h3>…och allt annat.</h3><p>Resor, en DJ till festen, någon som fixar bokföringen? Fråga oss. Vi har nätverket.</p></div>
-<a href="#offert" class="btn btn-dark">Fråga oss</a>
+<section id="tjanster" class="wrap services">
+<h2 class="h2" aria-label="Vi fixar kläder, merch, resor, visitkort, tryck, hemsidor, julklappar och mycket mer"><span aria-hidden="true">Vi fixar <span class="fx" id="fx-word" style="color:#E8501A">kläder</span></span></h2>
+<div class="tiles">
+<div class="tile" style="background:#FFE4D6"><span class="n" style="color:#9A3412">01</span><div><h3>Företagskläder</h3><p>Tröjor och jackor med er logga.</p></div></div>
+<div class="tile" style="background:#E6E2FF"><span class="n" style="color:#3A2BB0">02</span><div><h3>Profilprodukter</h3><p>Muggar, flaskor och presenter.</p></div></div>
+<div class="tile" style="background:#DFF5E8"><span class="n" style="color:#13643F">03</span><div><h3>Mässor</h3><p>Monter, roll-ups och giveaways.</p></div></div>
+<div class="tile" style="background:#F7E1F2"><span class="n" style="color:#8A1F77">04</span><div><h3>Events</h3><p>Kick-offs, fester och konferenser.</p></div></div>
+<div class="tile" style="background:#FDE1EA"><span class="n" style="color:#9D1D4B">05</span><div><h3>Tryck</h3><p>Visitkort, broschyrer och skyltar.</p></div></div>
+<div class="tile" style="background:#DDF2F3"><span class="n" style="color:#0B5F64">06</span><div><h3>Välkomstpaket</h3><p>Färdigt för nyanställda.</p></div></div>
+<div class="tile" style="background:#FFF2D6"><span class="n" style="color:#7A4D00">07</span><div><h3>Marknadsföring</h3><p>Kampanjer och innehåll.</p></div></div>
+<div class="tile" style="background:#E9F5DC"><span class="n" style="color:#3B6212">08</span><div><h3>Städ och hygien</h3><p>Förbrukning, levererat löpande.</p></div></div>
+</div>
+<div class="more"><h3>…och allt annat. Resor, en DJ, bokföring?</h3><a href="#offert" class="btn btn-white">Fråga oss</a></div>
+</section>
+
+<section id="avtalskoll" class="band">
+<div class="panel" style="background:var(--lilac)">
+<div class="txt">
+<p class="pill">Lanseras snart · AI-avtalskoll</p>
+<h2 style="font-size:clamp(44px,6vw,72px);line-height:.98;letter-spacing:-.055em">Betalar ni för mycket?</h2>
+<p class="lead" style="color:#2E2A4A">Snart kan ni ladda upp ert avtal eller en faktura och få ett svar direkt. Vår AI jämför med vårt nätverk, utan att ni behöver läsa några prislistor.</p>
+<p class="lead" style="color:#2E2A4A;font-size:17px">Vill ni ha en jämförelse redan nu? Skicka en förfrågan, så går vi igenom ert avtal manuellt.</p>
+<a href="#offert" class="btn btn-dark" style="margin-top:28px">Skicka en förfrågan</a>
+</div>
+<div class="phone" aria-hidden="true">
+<div class="screen">
+<p class="top">fixxa · avtalskoll · exempel</p>
+<div class="stage on" data-stage="0">
+<div class="up"><svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#4B36D6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3v4a1 1 0 0 0 1 1h4"/><path d="M17 21H7a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h7l5 5v11a2 2 0 0 1-2 2z"/><path d="M12 11v6"/><path d="M9.5 13.5 12 11l2.5 2.5"/></svg></div>
+<p class="display" style="font-size:26px;margin:0">Ladda upp ert avtal</p>
+<p style="margin:0;font-size:15px;color:var(--muted)">PDF, bild eller faktura</p>
+<span class="btn btn-dark" style="margin-top:8px">Välj fil</span>
+</div>
+<div class="stage" data-stage="1" style="justify-content:flex-start">
+<div class="file"><span>PDF</span>Avtal_profilprodukter.pdf</div>
+<div class="steps"><div class="step"><span class="ind"></span>Läser avtalet</div><div class="step"><span class="ind"></span>Hittar artiklar och villkor</div><div class="step"><span class="ind"></span>Jämför med vårt nätverk</div></div>
+</div>
+<div class="stage" data-stage="2">
+<div class="yes">YES!</div>
+<p class="display" style="font-size:30px;line-height:1.05;margin:8px 0 0">Vi kan göra det billigare.</p>
+<p style="margin:0;font-size:15px;color:var(--muted)">Exempel på hur ett svar kan se ut.</p>
+</div>
 </div>
 </div>
 </div>
 </section>
 
-<section id="sa-funkar-det" class="wrap" style="padding-top:96px;padding-bottom:96px">
-<h2 style="margin-bottom:48px">Så funkar det</h2>
-<div class="steps">
-<div><div class="num">1</div><h3>Berätta vad ni behöver</h3><p>Skicka en förfrågan här, eller ring. Stort eller litet, en gång eller varje kvartal.</p></div>
-<div><div class="num">2</div><h3>Få en offert</h3><p>Vi tar fram förslag och pris från rätt leverantörer. Ni godkänner, vi kör.</p></div>
-<div><div class="num">3</div><h3>Vi fixar resten</h3><p>Beställning, leverans, returer och fakturor går via oss. En kontakt, en faktura.</p></div>
-</div>
+<section class="wrap statement">
+<p class="display">En kontakt.<br><span>En faktura.</span></p>
 </section>
 
-<section id="offert" class="form-wrap">
-<h2>Vad kan vi fixa åt er?</h2>
-<p class="sub" style="margin-bottom:40px">Fyll i det ni vet, så hör vi av oss inom en arbetsdag.</p>
+<section id="sa-funkar-det" class="wrap how">
+<div><b>1</b><h3>Berätta vad ni behöver</h3><p>Skicka en förfrågan med det ni vet.</p></div>
+<div><b>2</b><h3>Få en offert</h3><p>Inom en arbetsdag, från rätt leverantörer.</p></div>
+<div><b>3</b><h3>Vi fixar resten</h3><p>Beställning, leverans och fakturor via oss.</p></div>
+</section>
+
+<section id="offert" class="band">
+<div class="panel form-panel" style="align-items:flex-start">
+<div class="txt" style="flex:1 1 340px">
+<h2 class="h2">Vad kan vi fixa åt er?</h2>
+<p class="lead">Fyll i det ni vet. Svar inom en arbetsdag.</p>
+</div>
 <!-- Byt FORMSPREE_ID mot ert formulär-ID från formspree.io för att ta emot förfrågningar via e-post -->
 <form id="offertform" action="https://formspree.io/f/FORMSPREE_ID" method="POST">
-<fieldset>
-<legend>Vad gäller det? Välj en eller flera.</legend>
+<fieldset style="border:0;margin:0;padding:0">
+<legend style="font-size:14px;font-weight:600;margin-bottom:10px">Vad gäller det? Välj en eller flera.</legend>
 <div class="chips" id="chips"></div>
 <input type="hidden" name="Tjänster" id="tjanster-val">
 </fieldset>
-<label>Beskriv vad ni behöver
-<textarea name="Beskrivning" rows="3" placeholder="T.ex. 60 hoodies med broderad logga till kick-off i mars"></textarea>
-</label>
-<div class="fields">
+<label>Beskriv vad ni behöver<textarea name="Beskrivning" rows="3" placeholder="T.ex. 60 hoodies med broderad logga till kick-off i mars"></textarea></label>
+<div class="two">
 <label>När behöver ni det?<input type="text" name="När" placeholder="Datum eller vecka"></label>
-<label>Ungefärlig budget<input type="text" name="Budget" placeholder="Valfritt"></label>
-<label>Namn<input type="text" name="Namn" autocomplete="name" required></label>
 <label>Företag<input type="text" name="Företag" autocomplete="organization"></label>
+<label>Namn<input type="text" name="Namn" autocomplete="name" required></label>
 <label>E-post<input type="email" name="email" autocomplete="email" required></label>
-<label>Telefon<input type="tel" name="Telefon" autocomplete="tel"></label>
 </div>
-<button type="submit" class="btn btn-accent">Skicka förfrågan</button>
+<button type="submit" class="btn btn-dark">Skicka förfrågan</button>
 </form>
 <div class="thanks" id="thanks" role="status">
-<h3 style="font-size:32px">Tack! Vi är på det.</h3>
-<p style="margin:0;font-size:18px;color:var(--muted)">Vi återkommer inom en arbetsdag med frågor eller ett första förslag.</p>
+<div class="yes" style="animation:none;width:96px;height:96px;font-size:40px">✓</div>
+<h3 style="font-size:32px;letter-spacing:-.04em">Tack! Vi är på det.</h3>
+<p style="margin:0;color:var(--muted)">Vi återkommer inom en arbetsdag.</p>
+</div>
 </div>
 </section>
 </main>
 
-<footer>
-<div class="wrap">
-<div class="logo">Fixxa<span>.</span></div>
+<footer class="wrap">
+<div class="logo">fixxa</div>
 <div>Stockholm · [E-POST] · [TELEFON]</div>
-<div>© 2027 [BOLAGSNAMN AB]</div>
-</div>
 </footer>
 
 <script>
 (function(){
-  var labels=[['Företagskläder','#FFF4EE','#9A3412','#E8501A','#fff'],['Profilprodukter','#F1F4FF','#2438A8','#2F4BE8','#fff'],['Mässa','#EEF8F2','#166044','#1C8A5A','#fff'],['Event eller kick-off','#F6F1FE','#5B2DB0','#7A3FE0','#fff'],['Visitkort och tryck','#FDF1F5','#9D1D4B','#D6336C','#fff'],['Välkomstpaket','#EEF8F8','#0B5F64','#0E7F86','#fff'],['Marknadsföring','#FFF9E8','#7A4D00','#E0A400','#2B1C00'],['Resa','#EFF6FF','#0B4F8A','#1E78C8','#fff'],['Städ- och hygienartiklar','#F3F9EC','#3B6212','#5B8C1E','#fff'],['Något annat','#F5F5F2','#3D3C39','#15151A','#fff']];
+  var chips=[['Företagskläder','#FFE4D6','#9A3412','#E8501A'],['Profilprodukter','#E6E2FF','#3A2BB0','#4B36D6'],['Mässa','#DFF5E8','#13643F','#13865A'],['Event eller kick-off','#F7E1F2','#8A1F77','#B0329E'],['Visitkort och tryck','#FDE1EA','#9D1D4B','#D6336C'],['Välkomstpaket','#DDF2F3','#0B5F64','#0E7F86'],['Marknadsföring','#FFF2D6','#7A4D00','#B45309'],['Resa','#E1EEFF','#0B4F8A','#1E78C8'],['Städ- och hygienartiklar','#E9F5DC','#3B6212','#5B8C1E'],['Något annat','#F2F1EE','#3A3A40','#0B0B0C']];
   var box=document.getElementById('chips'), hidden=document.getElementById('tjanster-val');
   function sync(){hidden.value=[].slice.call(box.querySelectorAll('[aria-pressed="true"]')).map(function(b){return b.textContent}).join(', ')}
-  labels.forEach(function(c){
+  chips.forEach(function(c){
     var b=document.createElement('button');b.type='button';b.className='chip';b.textContent=c[0];b.setAttribute('aria-pressed','false');
-    b.style.setProperty('--c-bg',c[1]);b.style.setProperty('--c-fg',c[2]);b.style.setProperty('--c-sbg',c[3]);b.style.setProperty('--c-sfg',c[4]);
+    b.style.setProperty('--c-bg',c[1]);b.style.setProperty('--c-fg',c[2]);b.style.setProperty('--c-on',c[3]);
     b.addEventListener('click',function(){b.setAttribute('aria-pressed',b.getAttribute('aria-pressed')==='true'?'false':'true');sync()});
     box.appendChild(b);
   });
@@ -214,17 +283,18 @@ form .btn{align-self:stretch;text-align:center}}
       .then(function(r){if(r.ok){done()}else{alert('Något gick fel. Mejla oss gärna direkt.')}})
       .catch(function(){alert('Något gick fel. Mejla oss gärna direkt.')});
   });
-  var words=['kläder','merch','resor','visitkort','tryck','hemsidor','julklappar'];
-  var colors=['#E8501A','#2F4BE8','#1C8A5A','#7A3FE0','#D6336C','#0E7F86','#C2410C'];
-  var w=document.getElementById('fx-word'), i=0, hi=0;
-  setInterval(function(){
-    i=(i+1)%words.length;
-    var n=w.cloneNode(false); n.textContent=words[i]; n.style.color=colors[i];
-    w.parentNode.replaceChild(n,w); w=n;
-    var hw=['behöver','vill ha','längtar efter','saknar','önskar'];
-    var h=document.getElementById('hero-word'), hn=h.cloneNode(false); hi=(hi+1)%hw.length; hn.textContent=hw[hi];
-    h.parentNode.replaceChild(hn,h);
-  },2000);
+  function swap(id,text,color){var w=document.getElementById(id),n=w.cloneNode(false);n.textContent=text;if(color)n.style.color=color;w.parentNode.replaceChild(n,w)}
+  var words=['kläder','merch','resor','visitkort','tryck','hemsidor','julklappar'], colors=['#E8501A','#4B36D6','#13865A','#B0329E','#D6336C','#0E7F86','#B45309'];
+  var hw=['behöver','vill ha','längtar efter','saknar','önskar'], i=0, hi=0;
+  setInterval(function(){i=(i+1)%words.length;hi=(hi+1)%hw.length;swap('fx-word',words[i],colors[i]);swap('hero-word',hw[hi])},2000);
+  var stages=document.querySelectorAll('.stage'), steps=document.querySelectorAll('.step'), t=0;
+  function show(s){stages.forEach(function(el){el.classList.toggle('on',el.getAttribute('data-stage')==s)})}
+  function tick(){
+    var seq=[[0],[1,0],[1,1],[1,2],[2],[2]];var cur=seq[t%seq.length];show(cur[0]);
+    steps.forEach(function(el,k){el.className='step'+(cur[0]!==1?'':(k<cur[1]?' done':k===cur[1]?' active':''));el.querySelector('.ind').textContent=(cur[0]===1&&k<cur[1])?'✓':''});
+    t++;
+  }
+  if(!window.matchMedia('(prefers-reduced-motion: reduce)').matches){tick();setInterval(tick,1400)}else{show(2)}
 })();
 </script>
 </body>
