@@ -1,0 +1,223 @@
+<!doctype html>
+<html lang="sv">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fixxa – allt ert företag behöver, en kontakt</title>
+<meta name="description" content="Företagskläder, profilprodukter, events, mässor, resor och marknadsföring i Stockholm. Ni berättar vad ni behöver, vi fixar resten.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#15151A;--ground:#F6F5F1;--accent:#FF5A1F;--muted:#3D3C39;--soft:#6B6A66;--line:#CFCDC6}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--ground);color:var(--ink);font-family:Inter,system-ui,sans-serif;line-height:1.5}
+a{color:var(--ink)}a:hover{color:#B83A0C}
+h1,h2,h3{font-family:'Space Grotesk',sans-serif;letter-spacing:-0.02em;margin:0}
+.wrap{max-width:1240px;margin:0 auto;padding:0 32px}
+.btn{display:inline-block;text-decoration:none;font-weight:600;font-size:17px;padding:16px 28px;border-radius:999px;border:0;cursor:pointer;font-family:inherit}
+.btn-accent{background:var(--accent);color:var(--ink)}
+.btn-accent:hover{background:#ff7240;color:var(--ink)}
+.btn-dark{background:var(--ink);color:var(--ground)}
+.btn-dark:hover{background:#2c2c33;color:var(--ground)}
+.btn-line{border:1.5px solid var(--ink);padding:14.5px 26px}
+header .wrap{display:flex;flex-wrap:wrap;gap:16px;align-items:center;justify-content:space-between;padding-top:24px;padding-bottom:24px}
+.logo{font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:28px;letter-spacing:-0.02em}
+.logo span{color:var(--accent)}
+nav{display:flex;flex-wrap:wrap;gap:28px;align-items:center;font-size:15px;font-weight:500}
+nav a{text-decoration:none}
+nav .btn{font-size:15px;padding:12px 20px}
+.hero{display:flex;flex-wrap:wrap;gap:56px;align-items:center;padding-top:72px;padding-bottom:96px}
+.hero-text{flex:999 1 520px;min-width:0}
+.eyebrow{margin:0 0 20px;font-size:14px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--soft)}
+.hero h1{font-size:clamp(44px,6vw,72px);line-height:1.02;letter-spacing:-0.03em}
+.hero h1 span{color:var(--accent)}
+.lead{margin:28px 0 0;font-size:20px;line-height:1.55;color:var(--muted);max-width:560px}
+.ctas{margin-top:40px;display:flex;flex-wrap:wrap;gap:14px}
+.orders{flex:1 1 380px;min-width:0;display:flex;flex-direction:column;gap:14px}
+.order{background:#fff;border-radius:20px;padding:24px}
+.order.dark{background:var(--ink);color:var(--ground)}
+.order.offset{margin-left:32px}
+.order-top{display:flex;justify-content:space-between;gap:12px;align-items:center;font-weight:600}
+.order p{margin:8px 0 0;font-size:14px;color:var(--soft)}
+.order.dark p{color:#B9B8B3}
+.pill{font-size:13px;font-weight:600;padding:6px 12px;border-radius:999px;white-space:nowrap}
+section{scroll-margin-top:16px}
+.white{background:#fff;padding:96px 0}
+.dark-section{background:var(--ink);color:var(--ground);padding:96px 0}
+h2{font-size:clamp(34px,4vw,48px);line-height:1.1}
+.sub{margin:16px 0 48px;font-size:18px;color:var(--muted);max-width:620px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px}
+.card{background:var(--ground);border-radius:20px;padding:28px}
+.card h3{font-size:22px}
+.card p{margin:10px 0 0;font-size:15px;line-height:1.55;color:var(--muted)}
+.card-cta{background:var(--accent);grid-column:1/-1;display:flex;flex-wrap:wrap;gap:20px;align-items:center;justify-content:space-between}
+.card-cta h3{font-size:28px}
+.card-cta p{color:var(--ink);font-size:16px}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:40px}
+.num{font-family:'Space Grotesk',sans-serif;font-size:56px;font-weight:700;color:var(--accent);line-height:1}
+.steps h3{margin:16px 0 8px;font-size:22px;font-family:Inter,sans-serif;letter-spacing:0}
+.steps p{margin:0;font-size:16px;line-height:1.55;color:var(--muted)}
+.portal{display:flex;flex-wrap:wrap;gap:48px;align-items:center}
+.portal > div:first-child{flex:999 1 480px;min-width:0}
+.portal-list{flex:1 1 360px;min-width:0;display:flex;flex-direction:column;gap:12px}
+.portal-row{background:#24242A;border-radius:16px;padding:20px;display:flex;justify-content:space-between;gap:12px}
+.portal-row span:last-child{color:#FF8A5C;font-weight:600}
+.form-wrap{max-width:880px;margin:0 auto;padding:96px 32px}
+form,.thanks{background:#fff;border-radius:24px;padding:40px;display:flex;flex-direction:column;gap:24px}
+fieldset{border:0;margin:0;padding:0}
+legend{font-weight:600;margin-bottom:12px}
+.chips{display:flex;flex-wrap:wrap;gap:10px}
+.chip{font:inherit;font-size:15px;font-weight:500;min-height:44px;padding:10px 18px;border-radius:999px;border:1.5px solid var(--line);background:#fff;color:var(--ink);cursor:pointer}
+.chip[aria-pressed="true"]{background:var(--ink);border-color:var(--ink);color:var(--ground)}
+label{display:flex;flex-direction:column;gap:8px;font-weight:600}
+input,textarea{font:inherit;font-weight:400;border:1.5px solid var(--line);border-radius:12px;padding:14px;background:#fff;color:var(--ink)}
+input:focus,textarea:focus,.chip:focus-visible,.btn:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+textarea{resize:vertical}
+.fields{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px}
+form .btn{align-self:flex-start}
+.thanks{display:none}
+footer{border-top:1px solid #DEDCD5}
+footer .wrap{padding-top:40px;padding-bottom:40px;display:flex;flex-wrap:wrap;gap:24px;justify-content:space-between;align-items:center;font-size:15px;color:var(--muted)}
+footer .logo{font-size:22px;color:var(--ink)}
+@media (max-width:600px){.wrap,.form-wrap{padding-left:20px;padding-right:20px}form,.thanks{padding:24px}.order.offset{margin-left:0}nav{gap:18px}}
+</style>
+</head>
+<body>
+
+<header>
+<div class="wrap">
+<div class="logo">Fixxa<span>.</span></div>
+<nav>
+<a href="#tjanster">Tjänster</a>
+<a href="#sa-funkar-det">Så funkar det</a>
+<a href="#kundportal">Kundportal</a>
+<a href="#offert" class="btn btn-dark">Begär offert</a>
+</nav>
+</div>
+</header>
+
+<main>
+<div class="wrap hero">
+<div class="hero-text">
+<p class="eyebrow">Stockholm · för företag</p>
+<h1>Allt ert företag behöver. <span>En kontakt.</span></h1>
+<p class="lead">Företagskläder, profilprodukter, events, mässor, resor och marknadsföring. Ni berättar vad ni behöver, vi fixar resten. Inga fler leverantörer att jaga.</p>
+<div class="ctas">
+<a href="#offert" class="btn btn-accent">Skicka en förfrågan</a>
+<a href="#tjanster" class="btn btn-line">Se vad vi fixar</a>
+</div>
+</div>
+<div class="orders" aria-hidden="true">
+<div class="order"><div class="order-top"><span>Kick-off, 40 personer</span><span class="pill" style="background:#DDF3E4;color:#1D5B33">Klart</span></div><p>Lokal, mat, DJ och tröjor med logga</p></div>
+<div class="order offset"><div class="order-top"><span>Mässmonter + giveaways</span><span class="pill" style="background:#FFE6DB;color:#8A2E08">På gång</span></div><p>Roll-ups, tryck och 500 tygpåsar</p></div>
+<div class="order dark"><div class="order-top"><span>Välkomstpaket, nyanställda</span><span class="pill" style="background:#2C2C33;color:#F6F5F1">Beställ igen</span></div><p>Hoodie, flaska, anteckningsbok, visitkort</p></div>
+</div>
+</div>
+
+<section id="tjanster" class="white">
+<div class="wrap">
+<h2>Det vi kan fixa</h2>
+<p class="sub">Här är det de flesta frågar efter. Men listan tar inte slut här: hör av er med det ni behöver.</p>
+<div class="grid">
+<div class="card"><h3>Företagskläder</h3><p>Tröjor, jackor och arbetskläder med er logga, tryckt eller broderad.</p></div>
+<div class="card"><h3>Profilprodukter</h3><p>Muggar, flaskor, påsar, pennor och presenter till kunder och personal.</p></div>
+<div class="card"><h3>Mässor</h3><p>Monter, roll-ups, tryck och giveaways. Allt på plats till rätt dag.</p></div>
+<div class="card"><h3>Events och kick-offs</h3><p>Lokal, mat, musik och profilering, från idé till sista gästen.</p></div>
+<div class="card"><h3>Visitkort och tryck</h3><p>Visitkort, broschyrer, skyltar och allt annat som ska tryckas.</p></div>
+<div class="card"><h3>Välkomstpaket</h3><p>Färdiga paket till nyanställda, redo att beställas om och om igen.</p></div>
+<div class="card"><h3>Marknadsföring</h3><p>Kampanjer, innehåll, sociala medier och varumärke, när ni behöver en hand med att synas.</p></div>
+<div class="card card-cta">
+<div><h3>…och allt annat.</h3><p>Resor, en DJ till festen, någon som fixar bokföringen? Fråga oss. Vi har nätverket.</p></div>
+<a href="#offert" class="btn btn-dark">Fråga oss</a>
+</div>
+</div>
+</div>
+</section>
+
+<section id="sa-funkar-det" class="wrap" style="padding-top:96px;padding-bottom:96px">
+<h2 style="margin-bottom:48px">Så funkar det</h2>
+<div class="steps">
+<div><div class="num">1</div><h3>Berätta vad ni behöver</h3><p>Skicka en förfrågan här, eller ring. Stort eller litet, en gång eller varje kvartal.</p></div>
+<div><div class="num">2</div><h3>Få en offert</h3><p>Vi tar fram förslag och pris från rätt leverantörer. Ni godkänner, vi kör.</p></div>
+<div><div class="num">3</div><h3>Vi fixar resten</h3><p>Beställning, leverans, returer och fakturor går via oss. En kontakt, en faktura.</p></div>
+</div>
+</section>
+
+<section id="kundportal" class="dark-section">
+<div class="wrap portal">
+<div>
+<p class="eyebrow" style="color:#FF8A5C;margin-bottom:16px">Kommer snart</p>
+<h2>Er egen företagsprofil</h2>
+<p style="margin:20px 0 0;font-size:18px;line-height:1.55;color:#C9C8C3;max-width:540px">Som kund får ni en inloggning med er logga, era godkända produkter och tidigare beställningar. Behöver ni samma sak igen? Ett klick.</p>
+</div>
+<div class="portal-list" aria-hidden="true">
+<div class="portal-row"><span>Era produkter med logga</span><span>12 st</span></div>
+<div class="portal-row"><span>Tidigare beställningar</span><span>Beställ igen</span></div>
+<div class="portal-row"><span>Ny förfrågan</span><span>+</span></div>
+</div>
+</div>
+</section>
+
+<section id="offert" class="form-wrap">
+<h2>Vad kan vi fixa åt er?</h2>
+<p class="sub" style="margin-bottom:40px">Fyll i det ni vet, så hör vi av oss inom en arbetsdag.</p>
+<!-- Byt FORMSPREE_ID mot ert formulär-ID från formspree.io för att ta emot förfrågningar via e-post -->
+<form id="offertform" action="https://formspree.io/f/FORMSPREE_ID" method="POST">
+<fieldset>
+<legend>Vad gäller det? Välj en eller flera.</legend>
+<div class="chips" id="chips"></div>
+<input type="hidden" name="Tjänster" id="tjanster-val">
+</fieldset>
+<label>Beskriv vad ni behöver
+<textarea name="Beskrivning" rows="4" placeholder="T.ex. 60 hoodies med broderad logga till kick-off i mars"></textarea>
+</label>
+<div class="fields">
+<label>När behöver ni det?<input type="text" name="När" placeholder="Datum eller vecka"></label>
+<label>Ungefärlig budget<input type="text" name="Budget" placeholder="Valfritt"></label>
+<label>Namn<input type="text" name="Namn" autocomplete="name" required></label>
+<label>Företag<input type="text" name="Företag" autocomplete="organization"></label>
+<label>E-post<input type="email" name="email" autocomplete="email" required></label>
+<label>Telefon<input type="tel" name="Telefon" autocomplete="tel"></label>
+</div>
+<button type="submit" class="btn btn-accent">Skicka förfrågan</button>
+</form>
+<div class="thanks" id="thanks" role="status">
+<h3 style="font-size:32px">Tack! Vi är på det.</h3>
+<p style="margin:0;font-size:18px;color:var(--muted)">Vi återkommer inom en arbetsdag med frågor eller ett första förslag.</p>
+</div>
+</section>
+</main>
+
+<footer>
+<div class="wrap">
+<div class="logo">Fixxa<span>.</span></div>
+<div>Stockholm · [E-POST] · [TELEFON]</div>
+<div>© 2027 [BOLAGSNAMN AB]</div>
+</div>
+</footer>
+
+<script>
+(function(){
+  var labels=['Företagskläder','Profilprodukter','Mässa','Event eller kick-off','Visitkort och tryck','Välkomstpaket','Marknadsföring','Resa','Något annat'];
+  var box=document.getElementById('chips'), hidden=document.getElementById('tjanster-val');
+  function sync(){hidden.value=[].slice.call(box.querySelectorAll('[aria-pressed="true"]')).map(function(b){return b.textContent}).join(', ')}
+  labels.forEach(function(l){
+    var b=document.createElement('button');b.type='button';b.className='chip';b.textContent=l;b.setAttribute('aria-pressed','false');
+    b.addEventListener('click',function(){b.setAttribute('aria-pressed',b.getAttribute('aria-pressed')==='true'?'false':'true');sync()});
+    box.appendChild(b);
+  });
+  var form=document.getElementById('offertform'), thanks=document.getElementById('thanks');
+  form.addEventListener('submit',function(e){
+    e.preventDefault();
+    function done(){form.style.display='none';thanks.style.display='flex'}
+    if(form.action.indexOf('FORMSPREE_ID')!==-1){done();return}
+    fetch(form.action,{method:'POST',body:new FormData(form),headers:{'Accept':'application/json'}})
+      .then(function(r){if(r.ok){done()}else{alert('Något gick fel. Mejla oss gärna direkt.')}})
+      .catch(function(){alert('Något gick fel. Mejla oss gärna direkt.')});
+  });
+})();
+</script>
+</body>
+</html>
