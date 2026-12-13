@@ -1,4 +1,4 @@
-<h1 aria-label="Allt ert företag behöver, vill ha, längtar efter, saknar och önskar"><span aria-hidden="true">Allt ert företag<br><span class="fx" id="hero-word" style="color:#FFB48A">behöver</span></span></h1>
+<!doctype html>
 <html lang="sv">
 <head>
 <meta charset="utf-8">
@@ -106,6 +106,7 @@ textarea{resize:vertical;min-height:96px}
 .two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
 footer{display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between;align-items:center;color:var(--muted);font-size:15px;padding-top:24px;padding-bottom:56px}
 footer .logo{color:var(--ink);font-size:24px}
+.pop{background:#0B0B0C;color:#fff;display:flex;align-items:center;height:96px;overflow:hidden}.pop-label{flex:none;display:flex;align-items:center;gap:10px;padding:0 28px 0 32px;font-family:Manrope,sans-serif;font-weight:800;font-size:17px;letter-spacing:-.02em;white-space:nowrap}.pop-dot{width:10px;height:10px;border-radius:50%;background:#3BD688}.pop-wrap{flex:1;min-width:0;overflow:hidden}.pop-track{display:flex;width:max-content;animation:marq 32s linear infinite}.pop-wrap:hover .pop-track{animation-play-state:paused}@keyframes marq{to{transform:translateX(-50%)}}.pop-item{display:flex;align-items:center;gap:14px;padding-right:36px;white-space:nowrap;text-decoration:none}.pop-item img{width:64px;height:64px;border-radius:16px;object-fit:cover;background:#fff}.pop-item b{display:block;font-weight:600;font-size:15px}.pop-item small{display:block;font-size:13px;color:rgba(255,255,255,.65)}@media (max-width:640px){.pop{height:72px}.pop-label{padding:0 14px 0 18px;font-size:14px}.pop-item img{width:48px;height:48px;border-radius:12px}.pop-item{gap:10px;padding-right:24px}.pop-item b{font-size:13px}.pop-item small{font-size:12px}}@media (prefers-reduced-motion:reduce){.pop-track{animation:none}}
 
 @media (max-width:1000px){.tiles{grid-template-columns:repeat(2,minmax(0,1fr))}.how{grid-template-columns:1fr}}
 @media (max-width:640px){
@@ -137,7 +138,7 @@ form .btn{width:100%}
 .hero p{margin-top:18px;font-size:16px}
 .ctas{margin-top:28px;width:100%}
 header.wrap{padding:20px 18px 4px}
-  .phone{max-width:320px;border-radius:40px;padding:10px} .screen{min-height:360px;padding:22px 18px;border-radius:32px} .stage[data-stage="1"]{justify-content:center!important} .file{font-size:13px;padding:12px;overflow-wrap:anywhere} .step{font-size:15px} .steps{gap:14px} .yes{width:96px;height:96px;font-size:26px}
+.phone{max-width:320px;border-radius:40px;padding:10px} .screen{min-height:360px;padding:22px 18px;border-radius:32px} .stage[data-stage="1"]{justify-content:center!important} .file{font-size:13px;padding:12px;overflow-wrap:anywhere} .step{font-size:15px} .steps{gap:14px} .yes{width:96px;height:96px;font-size:26px}
 header .btn{padding:10px 18px;min-height:40px;font-size:14px}
 .logo{font-size:24px}
 .h2{font-size:36px}
@@ -166,7 +167,7 @@ header .btn{padding:10px 18px;min-height:40px;font-size:14px}
 </nav>
 </header>
 <div class="hero-body">
-<h1 aria-label="Allt ert företag behöver, vill ha, längtar efter, saknar och önskar"><span aria-hidden="true">Allt ert företag<br><span class="fx" id="hero-word">behöver</span></span></h1>
+<h1 aria-label="Allt ert företag behöver, vill ha, längtar efter, saknar och önskar"><span aria-hidden="true">Allt ert företag<br><span class="fx" id="hero-word" style="color:#FFB48A">behöver</span></span></h1>
 <p>Kläder, profilprodukter, events, mässor och resor. En kontakt, en faktura.</p>
 <div class="ctas">
 <a href="#offert" class="btn btn-white">Skicka en förfrågan</a>
@@ -174,11 +175,12 @@ header .btn{padding:10px 18px;min-height:40px;font-size:14px}
 </div>
 </div>
 </section>
+<section class="pop" aria-label="Populärt just nu"><div class="pop-label"><span class="pop-dot"></span>Populärt just nu</div><div class="pop-wrap"><div class="pop-track" id="pop-track"></div></div></section><script>(function(){var p=[['dean.jpg','Dean Crewneck Sweatshirt','från 549 kr'],['brace.jpg','Brace termosmugg 350 ml','från 81,50 kr'],['redding.jpg','Redding Vest','från 999 kr'],['camelbak.jpg','CamelBak Horizon termos','Pris på förfrågan']],h='';for(var k=0;k<4;k++)p.forEach(function(x){h+='<a class="pop-item" href="#offert"'+(k?' aria-hidden="true" tabindex="-1"':'')+'><img src="'+x[0]+'" alt="'+(k?'':x[1])+'" width="64" height="64"><span><b>'+x[1]+'</b><small>'+x[2]+'</small></span></a>'});document.getElementById('pop-track').innerHTML=h})();</script>
 
 <main>
 <section class="wrap split">
 <div>
-<h2 class="h2">Alla beställningar. En vy.</h2>
+<h2 class="h2">Alla beställningar. Ett ställe.</h2>
 <p class="lead">Vi håller koll på allt ni beställt via oss, från offert till leverans, och ni får besked när något är klart.</p>
 <a href="#offert" class="btn btn-dark" style="margin-top:32px">Kom igång</a>
 </div>
