@@ -310,7 +310,7 @@ body.mnav-lock{overflow:hidden}
   var nav=document.querySelector('header nav');if(!nav)return;
   var ic=function(d){return '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="'+d+'"/></svg>'};
   var b=document.createElement('button');b.type='button';b.className='mnav-btn';b.setAttribute('aria-label','Öppna meny');b.setAttribute('aria-expanded','false');b.setAttribute('aria-controls','mnav');b.innerHTML=ic('M4 7h16M4 12h16M4 17h16');nav.appendChild(b);
-  var links='';[].forEach.call(nav.querySelectorAll('a:not(.btn)'),function(a){links+='<a href="'+a.getAttribute('href')+'"'+(a.hasAttribute('aria-current')?' aria-current="page"':'')+'>'+a.textContent+'<span aria-hidden="true">→</span></a>'});
+  var home=/\/$|index\.html$/.test(location.pathname);var links='<a href="./"'+(home?' aria-current="page"':'')+'>Hem<span aria-hidden="true">→</span></a>';[].forEach.call(nav.querySelectorAll('a:not(.btn)'),function(a){links+='<a href="'+a.getAttribute('href')+'"'+(a.hasAttribute('aria-current')?' aria-current="page"':'')+'>'+a.textContent+'<span aria-hidden="true">→</span></a>'});
   var cta=nav.querySelector('a.btn');
   var m=document.createElement('div');m.className='mnav';m.id='mnav';m.setAttribute('role','dialog');m.setAttribute('aria-modal','true');m.setAttribute('aria-label','Meny');
   m.innerHTML='<div class="mnav-top"><a class="logo" href="./" style="text-decoration:none">fixxa</a><button type="button" class="mnav-close" aria-label="Stäng meny">'+ic('M6 6l12 12M18 6 6 18')+'</button></div><div class="mnav-links">'+links+'</div><a class="btn" href="'+(cta?cta.getAttribute('href'):'./#offert')+'">Begär offert</a>';
