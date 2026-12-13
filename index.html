@@ -1,4 +1,4 @@
-<!doctype html>
+<h1 aria-label="Allt ert företag behöver, vill ha, längtar efter, saknar och önskar"><span aria-hidden="true">Allt ert företag<br><span class="fx" id="hero-word" style="color:#FFB48A">behöver</span></span></h1>
 <html lang="sv">
 <head>
 <meta charset="utf-8">
@@ -305,8 +305,8 @@ header .btn{padding:10px 18px;min-height:40px;font-size:14px}
   });
   function swap(id,text,color){var w=document.getElementById(id),n=w.cloneNode(false);n.textContent=text;if(color)n.style.color=color;w.parentNode.replaceChild(n,w)}
   var words=['kläder','merch','resor','visitkort','tryck','hemsidor','julklappar'], colors=['#E8501A','#4B36D6','#13865A','#B0329E','#D6336C','#0E7F86','#B45309'];
-  var hw=['behöver','vill ha','längtar efter','saknar','önskar'], i=0, hi=0;
-  setInterval(function(){i=(i+1)%words.length;hi=(hi+1)%hw.length;swap('fx-word',words[i],colors[i]);swap('hero-word',hw[hi])},2000);
+  var hw=['behöver','vill ha','längtar efter','saknar','önskar'], hc=['#FFB48A','#C4B8FF','#7FE3B0','#F7A8E6','#FFD27A'], i=0, hi=0;
+  setInterval(function(){i=(i+1)%words.length;hi=(hi+1)%hw.length;swap('fx-word',words[i],colors[i]);swap('hero-word',hw[hi],hc[hi])},2000);
   var stages=document.querySelectorAll('.stage'), steps=document.querySelectorAll('.step'), t=0;
   function show(s){stages.forEach(function(el){el.classList.toggle('on',el.getAttribute('data-stage')==s)})}
   function tick(){
