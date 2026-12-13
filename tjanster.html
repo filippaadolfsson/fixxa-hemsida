@@ -68,6 +68,7 @@ nav .btn{font-size:15px;padding:12px 20px;min-height:44px}
 .band{max-width:1376px;margin:0 auto;padding:0 16px 16px}
 .svc{border-radius:48px;padding:72px 64px;display:flex;flex-wrap:wrap;gap:64px;align-items:center}
 .svc.rev{flex-wrap:wrap-reverse}
+.svc.flat{padding:64px;gap:32px 64px;align-items:flex-end}
 .svc>.txt{flex:1 1 460px;min-width:0}
 .svc .num{margin-bottom:18px;font-size:15px;font-weight:600}
 .svc .lede{margin-top:22px;font-size:19px;line-height:1.55;max-width:480px}
@@ -114,6 +115,7 @@ header .btn{padding:10px 18px;min-height:40px;font-size:14px}
 .h2{font-size:36px}
 .band{padding:0 8px 10px}
 .svc{padding:40px 20px;border-radius:32px;gap:36px}
+.svc.flat{padding:40px 20px;gap:20px}
 .svc .lede{font-size:16px}
 .chips span{font-size:14px;padding:8px 14px}
 .panel{padding:20px;border-radius:24px}
@@ -188,7 +190,7 @@ body.mnav-lock{overflow:hidden}
 <p class="num" style="color:#3A2BB0">01 · Marknadsföring</p>
 <h2 class="h2">Syns ni där era kunder finns?</h2>
 <p class="lede" style="color:#2E2A4A">Från en enkel kampanj till hela mässmontern. Vi tar fram det som behövs och ser till att allt hänger ihop med er profil.</p>
-<div class="chips"><span>Kampanjer och annonser</span><span>Innehåll till sociala medier</span><span>Visitkort och trycksaker</span><span>Roll-ups och skyltar</span><span>Nyhetsbrev</span></div>
+<div class="chips"><span>Kampanjer och annonser</span><span>Innehåll till sociala medier</span><span>Nyhetsbrev</span></div>
 </div>
 <div class="vis" style="display:flex;flex-direction:column;gap:12px">
 <div class="panel" style="padding:20px;gap:14px">
@@ -201,21 +203,14 @@ body.mnav-lock{overflow:hidden}
 </section>
 
 <section id="event" class="band">
-<div class="svc rev" style="background:#FFE4D6">
-<div class="vis panel">
-<p style="font-size:13px;font-weight:600;color:#9A3412">Kick-off · [DATUM]</p>
-<p style="margin-bottom:12px;font-family:Manrope,sans-serif;font-weight:800;font-size:26px;letter-spacing:-.03em">Dagens program</p>
-<div class="line"><b style="width:52px;color:#9A3412">09:00</b><span>Frukost och välkomstpaket</span></div>
-<div class="line"><b style="width:52px;color:#9A3412">10:00</b><span>Workshop i lokalen</span></div>
-<div class="line"><b style="width:52px;color:#9A3412">14:00</b><span>Teamaktivitet</span></div>
-<div class="line"><b style="width:52px;color:#9A3412">18:00</b><span>Middag och DJ</span></div>
-<div style="margin-top:10px;background:#FFE4D6;border-radius:16px;padding:12px 14px;font-size:14px;font-weight:600;color:#9A3412">Lokal, mat, tröjor och program: fixat</div>
-</div>
-<div class="txt">
+<div class="svc flat" style="background:#FFE4D6">
+<div class="txt" style="flex:1 1 520px">
 <p class="num" style="color:#9A3412">02 · Event och kick-off</p>
 <h2 class="h2">Kick-off om en månad. Ingen har bokat något.</h2>
-<p class="lede" style="color:#5A2A12">Låter det bekant? Vi planerar hela dagen, från lokal och mat till matchande tröjor och giveaways. Ni behöver bara dyka upp.</p>
-<div class="chips"><span>Kick-offs</span><span>Julfester och AW</span><span>Konferenser</span><span>Mässor</span><span>Kundevent</span></div>
+</div>
+<div class="txt" style="flex:1 1 400px">
+<p class="lede" style="color:#5A2A12;margin-top:0">Vi planerar hela dagen, från lokal och mat till matchande tröjor och giveaways. Ni behöver bara dyka upp.</p>
+<div class="chips" style="margin-top:24px"><span>Kick-offs</span><span>Julfester och AW</span><span>Konferenser</span><span>Mässor</span><span>Kundevent</span><span>DJ</span><span>Belysning</span><span>Catering</span></div>
 </div>
 </div>
 </section>
@@ -224,7 +219,7 @@ body.mnav-lock{overflow:hidden}
 <div class="svc" style="background:#E1EEFF">
 <div class="txt">
 <p class="num" style="color:#0B4F8A">03 · Resor</p>
-<h2 class="h2">Konferensresa utan<br class="dbr"> Excel-kaos.</h2>
+<h2 class="h2">Konferensresa utan <span style="white-space:nowrap">Excel-kaos.</span></h2>
 <p class="lede" style="color:#12304F">Flyg, hotell och aktiviteter för hela gruppen. Ni säger vart och när, vi löser resten och samlar allt på en faktura.</p>
 <div class="chips"><span>Konferensresor</span><span>Säljresor</span><span>Teamdagar</span><span>Hotell och flyg</span></div>
 </div>
