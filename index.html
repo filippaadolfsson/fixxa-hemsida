@@ -218,6 +218,20 @@ body.mnav-lock{overflow:hidden}
 .ak-sl{margin:0;font-size:15px;line-height:1.5;color:rgba(255,255,255,.7)}.ak-big{margin:8px 0 12px;font-family:Manrope,sans-serif;font-weight:800;font-size:60px;line-height:1;letter-spacing:-.05em;color:var(--green)}
 @media (max-width:640px){.ak-card{padding:24px 18px;border-radius:28px}.ak-report{padding:16px;border-radius:28px;gap:16px}.ak-table{padding:20px 16px}.ak-big{font-size:48px}#avtalskoll{padding-bottom:40px}.ak-table th:nth-child(2),.ak-table td:nth-child(2){display:none}.ak-table table{min-width:420px}.ak-ex{padding-bottom:72px}}
 main > .split:first-child{padding-top:168px}@media (max-width:640px){main > .split:first-child{padding-top:104px}}
+.hw{background:var(--ink);color:#fff;border-radius:48px;padding:72px 64px}
+.hw-head{display:flex;flex-wrap:wrap;gap:24px;align-items:flex-end;justify-content:space-between;margin-bottom:48px}
+.hw-head h2{margin:0;flex:1 1 520px;font-size:clamp(36px,5vw,60px);line-height:1;letter-spacing:-.05em;max-width:760px}
+.hw-k{flex-basis:100%}.hw-pill{margin:0;background:rgba(255,255,255,.12);color:#fff}
+.hw-btn{background:var(--green);color:var(--ink)}.hw-btn:hover{background:#5ee3a0}
+.hw-list{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;counter-reset:none}
+.hw-list li{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.1);border-radius:28px;padding:28px;display:flex;flex-direction:column}
+.hw-top{display:flex;justify-content:space-between;align-items:flex-start;margin-bottom:28px}
+.hw-ic{width:52px;height:52px;border-radius:16px;background:var(--green);color:var(--ink);display:flex;align-items:center;justify-content:center}
+.hw-n{font-family:Manrope,sans-serif;font-weight:800;font-size:15px;color:rgba(255,255,255,.4)}
+.hw-list h3{margin:0 0 8px;font-size:21px;letter-spacing:-.03em;line-height:1.15;color:#fff}
+.hw-list p{margin:0;font-size:15px;line-height:1.5;color:rgba(255,255,255,.7)}
+@media (max-width:1100px){.hw-list{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:640px){.hw{padding:40px 20px;border-radius:32px}.hw-head{margin-bottom:28px}.hw-list{grid-template-columns:1fr;gap:12px}.hw-list li{padding:22px}.hw-top{margin-bottom:18px}.hw-btn{width:100%}}
 </style>
 </head>
 <body>
@@ -274,14 +288,15 @@ main > .split:first-child{padding-top:168px}@media (max-width:640px){main > .spl
 <div class="more"><h3>…och allt annat. Resor, en DJ, bokföring?</h3><a href="#offert" class="btn btn-white">Fråga oss</a></div>
 </section>
 
-<section class="wrap statement">
-<p class="display">En kontakt.<br><span>En faktura.</span></p>
+<section id="sa-funkar-det" class="band">
+<div class="hw">
+<div class="hw-head"><div class="hw-k"><p class="pill hw-pill">Så funkar det</p></div><h2>Ni säger vad ni behöver. Vi fixar resten.</h2><a href="#offert" class="btn hw-btn">Begär offert</a></div>
+<ol class="hw-list"><li><div class="hw-top"><span class="hw-ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"/></svg></span><span class="hw-n">01</span></div><h3>Berätta vad ni behöver</h3><p>Mejla, ring eller fyll i formuläret. Det räcker med en rad.</p></li><li><div class="hw-top"><span class="hw-ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5"/><path d="M9 13h6M9 17h4"/></svg></span><span class="hw-n">02</span></div><h3>Offert inom en arbetsdag</h3><p>Vi hittar rätt leverantör och ger er två till tre alternativ.</p></li><li><div class="hw-top"><span class="hw-ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 6h11v10H3z"/><path d="M14 10h4l3 3v3h-7"/><circle cx="7" cy="18" r="2"/><circle cx="17" cy="18" r="2"/></svg></span><span class="hw-n">03</span></div><h3>Vi beställer och följer upp</h3><p>Tryck, korrektur och leverans. Ni får besked om något ändras.</p></li><li><div class="hw-top"><span class="hw-ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h12v18l-3-2-3 2-3-2-3 2z"/><path d="M9 8h6M9 12h6"/></svg></span><span class="hw-n">04</span></div><h3>En faktura för allt</h3><p>Allt samlat hos oss, oavsett hur många leverantörer som är inblandade.</p></li></ol>
+</div>
 </section>
 
-<section id="sa-funkar-det" class="wrap how">
-<div><b>1</b><h3>Berätta vad ni behöver</h3><p>Skicka en förfrågan med det ni vet.</p></div>
-<div><b>2</b><h3>Få en offert</h3><p>Inom en arbetsdag, från rätt leverantörer.</p></div>
-<div><b>3</b><h3>Vi fixar resten</h3><p>Beställning, leverans och fakturor via oss.</p></div>
+<section class="wrap statement">
+<p class="display">En kontakt.<br><span>En faktura.</span></p>
 </section>
 
 <section id="offert" class="band">
