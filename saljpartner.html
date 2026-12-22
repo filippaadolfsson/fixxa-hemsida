@@ -98,6 +98,7 @@ form input,form textarea{font:inherit;font-size:16px;font-weight:400;background:
 form textarea{resize:vertical;min-height:96px}
 footer{display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between;align-items:center;color:var(--muted);font-size:15px;padding-top:24px;padding-bottom:56px}
 footer .logo{color:var(--ink);font-size:24px}
+.lock{display:inline-flex;align-items:center;gap:14px;text-decoration:none;color:var(--ink)}.lock i{display:inline-block;width:.22em;height:.22em;border-radius:50%;background:var(--green);margin-left:.04em}.lock .bar{width:1px;height:28px;background:currentColor;opacity:.2}.lock .pb{display:flex;flex-direction:column;line-height:1.15}.lock .pb small{font-size:10px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}.lock .pb b{font-size:15px;font-weight:600;letter-spacing:-.01em}
 
 @media (max-width:1000px){.who{grid-template-columns:repeat(2,minmax(0,1fr))}.steps{grid-template-columns:1fr}}
 @media (max-width:640px){
@@ -241,7 +242,7 @@ body.mnav-lock{overflow:hidden}
 </main>
 
 <footer class="wrap">
-<div class="logo">profila</div>
+<a class="lock" href="./" aria-label="Profila, powered by Profileriet"><span class="logo">profila<i></i></span><span class="bar"></span><span class="pb"><small>Powered by</small><b>Profileriet</b></span></a>
 <div>Stockholm · <a href="mailto:info@profila.se">info@profila.se</a> · [TELEFON]</div>
 </footer>
 
