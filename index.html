@@ -229,7 +229,6 @@ main > .split:first-child{padding-top:168px}@media (max-width:640px){main > .spl
 <nav>
 <a href="tjanster.html">Tjänster</a>
 <a href="produkter.html">Produkter</a>
-<a href="#avtalskoll">Avtalskoll</a>
 <a href="#sa-funkar-det">Så funkar det</a>
 <a href="#offert" class="btn btn-white">Begär offert</a>
 </nav>
@@ -239,7 +238,7 @@ main > .split:first-child{padding-top:168px}@media (max-width:640px){main > .spl
 <p>Kläder, profilprodukter, events, mässor och resor.<br>En kontakt, en faktura.</p>
 <div class="ctas">
 <a href="#offert" class="btn btn-white">Skicka en förfrågan</a>
-<a href="#avtalskoll" class="btn btn-ghost">Jämför ert avtal</a>
+<a href="tjanster.html" class="btn btn-ghost">Se allt vi fixar</a>
 </div>
 </div>
 </section>
@@ -273,67 +272,6 @@ main > .split:first-child{padding-top:168px}@media (max-width:640px){main > .spl
 <div class="tile" style="background:#E9F5DC"><span class="n" style="color:#3B6212">08</span><div><h3>Städ och hygien</h3><p>Förbrukning, levererat löpande.</p></div></div>
 </div>
 <div class="more"><h3>…och allt annat. Resor, en DJ, bokföring?</h3><a href="#offert" class="btn btn-white">Fråga oss</a></div>
-</section>
-
-<section id="avtalskoll" class="band">
-<div class="panel" style="background:var(--lilac);align-items:flex-start">
-<div class="txt" style="flex:1 1 420px">
-<p class="pill"><span class="ak-dot"></span>Gratis avtalskoll</p>
-<h2 style="font-size:clamp(44px,6vw,72px);line-height:.98;letter-spacing:-.055em">Betalar ni för mycket?</h2>
-<p class="lead" style="color:#2E2A4A">Ladda upp en faktura eller ert avtal. Vi jämför varje artikel med priserna i vårt leverantörsnätverk och mejlar en rapport inom en arbetsdag.</p>
-<ol class="ak-steps">
-<li><b>1</b><div><h3>Ladda upp</h3><p>PDF eller foto på en faktura, ett avtal eller en offert.</p></div></li>
-<li><b>2</b><div><h3>Vi jämför</h3><p>AI läser dokumentet, och vi dubbelkollar varje rad mot motsvarande produkter.</p></div></li>
-<li><b>3</b><div><h3>Ni får svar</h3><p>En rapport med vad ni kan spara. Helt gratis och utan krav på att beställa.</p></div></li>
-</ol>
-</div>
-<div class="ak-card">
-<!-- Byt FORMSPREE_ID mot ert formulär-ID (Formspree med filuppladdning) för att ta emot filer direkt -->
-<form id="akform" action="https://formspree.io/f/FORMSPREE_ID" method="POST" enctype="multipart/form-data">
-<input type="hidden" name="_subject" value="Ny avtalskoll">
-<p class="ak-title">Starta en avtalskoll</p>
-<label class="ak-drop" id="ak-drop"><input type="file" name="fil" id="ak-file" accept=".pdf,.jpg,.jpeg,.png,application/pdf,image/*" required>
-<span class="ak-ic">&#8679;</span><b>Dra hit en fil eller klicka för att välja</b><small>PDF, JPG eller PNG · max 10 MB</small></label>
-<div class="ak-picked" id="ak-picked" hidden><span class="ak-ext">PDF</span><div><b id="ak-name"></b><small>Vald fil</small></div><button type="button" id="ak-change">Byt fil</button></div>
-<div class="ak-row">
-<label>Företag<input type="text" name="foretag" required></label>
-<label>Namn<input type="text" name="namn" required></label>
-</div>
-<label>E-post för rapporten<input type="email" name="email" required></label>
-<label>Ungefär hur mycket köper ni per år? (valfritt)<input type="text" name="volym" placeholder="T.ex. 200 t-shirts och 100 muggar"></label>
-<label class="ak-ok"><input type="checkbox" name="samtycke" required>Vi använder dokumentet bara för jämförelsen och raderar det inom 30 dagar.</label>
-<button type="submit" class="btn btn-dark">Skicka för jämförelse</button>
-</form>
-<div class="ak-done" id="ak-done" hidden>
-<span class="ak-check">&#10003;</span>
-<p class="ak-title" style="margin:8px 0 0">Tack! Ett steg kvar.</p>
-<p id="ak-done-txt">Vi har öppnat ett mejl till info@profila.se. Bifoga er fil i mejlet och skicka, så får ni rapporten inom en arbetsdag.</p>
-</div>
-</div>
-</div>
-</section>
-
-<section class="wrap ak-ex">
-<p class="ak-kicker">Exempel på rapport</p>
-<h3 class="h2" style="margin:0 0 28px">Så här ser svaret ut</h3>
-<div class="ak-report">
-<div class="ak-table"><table>
-<thead><tr><th>Artikel</th><th>Antal</th><th>Ni betalar</th><th>Hos Profila</th><th>Skillnad</th></tr></thead>
-<tbody>
-<tr><td>T-shirt med tryck, 1 färg</td><td>200</td><td>129 kr/st</td><td>98 kr/st</td><td class="g">−6 200 kr</td></tr>
-<tr><td>Hoodie med brodyr</td><td>50</td><td>459 kr/st</td><td>389 kr/st</td><td class="g">−3 500 kr</td></tr>
-<tr><td>Termosmugg med logga</td><td>100</td><td>189 kr/st</td><td>165 kr/st</td><td class="g">−2 400 kr</td></tr>
-<tr><td>Pennor med tryck</td><td>500</td><td>6 kr/st</td><td>7 kr/st</td><td class="r">+500 kr</td></tr>
-<tr><td>Specialtillverkad pin, 25 mm</td><td>300</td><td>22 kr/st</td><td><span class="ak-tag">Vi tar fram pris</span></td><td class="m">–</td></tr>
-</tbody></table>
-<div class="ak-note"><span>i</span><p><b>1 artikel saknade en direkt jämförelse.</b> Vi frågar våra leverantörer och skickar ett pris inom två arbetsdagar.</p></div>
-<p class="ak-small">Vi visar även rader där ni redan har ett bra pris. Priserna gäller samma antal och samma typ av tryck som på er faktura.</p>
-</div>
-<div class="ak-sum">
-<div><p class="ak-sl">Möjlig besparing per år</p><p class="ak-big">11 600 kr</p><p class="ak-sl" style="color:rgba(255,255,255,.78)">Ungefär 16 % lägre än i dag, på 3 av 4 jämförda artiklar.</p></div>
-<a href="#avtalskoll" class="btn" style="background:var(--green);color:var(--ink)">Starta en avtalskoll</a>
-</div>
-</div>
 </section>
 
 <section class="wrap statement">
