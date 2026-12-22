@@ -225,7 +225,7 @@ body.mnav-lock{overflow:hidden}
 <div class="contact">
 <div><h2 class="h2">Hör av dig</h2><p class="lead">Ingen ansökan behövs. Skicka dina uppgifter, så sätter vi upp din personliga kod.</p></div>
 <!-- Byt FORMSPREE_ID mot ert formulär-ID från formspree.io för att ta emot meddelanden via e-post -->
-<form id="partnerform" action="https://formspree.io/f/FORMSPREE_ID" method="POST">
+<form id="partnerform" action="https://formspree.io/f/xdezpevj" method="POST">
 <input type="hidden" name="_subject" value="Ny säljpartner">
 <div class="two">
 <label>Namn<input type="text" name="Namn" autocomplete="name" required></label>
@@ -257,8 +257,8 @@ body.mnav-lock{overflow:hidden}
     function done(){form.style.display='none';thanks.style.display='flex'}
     if(form.action.indexOf('FORMSPREE_ID')!==-1){done();return}
     fetch(form.action,{method:'POST',body:new FormData(form),headers:{'Accept':'application/json'}})
-      .then(function(r){if(r.ok){done()}else{alert('Något gick fel. Mejla oss gärna direkt.')}})
-      .catch(function(){alert('Något gick fel. Mejla oss gärna direkt.')});
+      .then(function(r){if(r.ok){done()}else{alert('Något gick fel. Mejla oss gärna på info@profila.se.')}})
+      .catch(function(){alert('Något gick fel. Mejla oss gärna på info@profila.se.')});
   });
 })();
 </script>
