@@ -3,21 +3,21 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Tjänster – Fixxa</title>
+<title>Tjänster – Profila</title>
 <meta name="description" content="Marknadsföring, event, resor och städ för företag i Stockholm. En kontakt, en faktura.">
 <meta property="og:type" content="website">
-<meta property="og:site_name" content="Fixxa">
-<meta property="og:title" content="Tjänster – Fixxa">
+<meta property="og:site_name" content="Profila">
+<meta property="og:title" content="Tjänster – Profila">
 <meta property="og:description" content="Marknadsföring, event, resor och städ. En kontakt, en faktura.">
-<meta property="og:image" content="https://filippaadolfsson.github.io/fixxa-hemsida/og-v3.png">
+<meta property="og:image" content="https://profila.se/og-v4.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:url" content="https://filippaadolfsson.github.io/fixxa-hemsida/tjanster.html">
+<meta property="og:url" content="https://profila.se/tjanster.html">
 <meta property="og:locale" content="sv_SE">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#0B0B0C">
-<link rel="icon" type="image/png" href="favicon.png">
-<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="icon" type="image/png" href="favicon.png?v=2">
+<link rel="apple-touch-icon" href="apple-touch-icon.png?v=2">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
@@ -153,7 +153,7 @@ body.mnav-lock{overflow:hidden}
 <body>
 
 <header class="wrap">
-<a class="logo" href="./">fixxa</a>
+<a class="logo" href="./">profila</a>
 <nav>
 <a href="tjanster.html" aria-current="page">Tjänster</a>
 <a href="produkter.html">Produkter</a>
@@ -180,7 +180,7 @@ body.mnav-lock{overflow:hidden}
 <div class="item"><span class="check"></span><span class="text">Hotell och flyg till säljresan</span><span class="tag" style="background:#E1EEFF;color:#0B4F8A">Resa</span></div>
 <div class="item"><span class="check"></span><span class="text">Slut på handsprit och papper</span><span class="tag" style="background:#DFF5E8;color:#13643F">Städ</span></div>
 <div class="item"><span class="check"></span><span class="text">Tröjor till nya kollegorna</span><span class="tag" style="background:#F7E1F2;color:#8A1F77">Kläder</span></div>
-<button type="button" id="handover">Lämna över till Fixxa</button>
+<button type="button" id="handover">Lämna över till Profila</button>
 </div>
 </section>
 
@@ -280,7 +280,7 @@ body.mnav-lock{overflow:hidden}
 </main>
 
 <footer class="wrap">
-<div class="logo">fixxa</div>
+<div class="logo">profila</div>
 <div>Stockholm · [E-POST] · [TELEFON]</div>
 </footer>
 
@@ -295,7 +295,7 @@ body.mnav-lock{overflow:hidden}
     items.forEach(function(el,k){var d=k<done;el.classList.toggle('done',d);el.querySelector('.check').textContent=d?'✓':''});
     count.textContent=done+' av '+items.length+' klara';
     var all=done>=items.length;btn.classList.toggle('all',all);
-    btn.textContent=all?'Fixat. Vad mer?':(timer?'Fixar…':'Lämna över till Fixxa');
+    btn.textContent=all?'Fixat. Vad mer?':(timer?'Fixar…':'Lämna över till Profila');
   }
   btn.addEventListener('click',function(){
     if(timer)return;
@@ -313,7 +313,7 @@ body.mnav-lock{overflow:hidden}
   var home=/\/$|index\.html$/.test(location.pathname);var links='<a href="./"'+(home?' aria-current="page"':'')+'>Hem<span aria-hidden="true">→</span></a>';[].forEach.call(nav.querySelectorAll('a:not(.btn)'),function(a){links+='<a href="'+a.getAttribute('href')+'"'+(a.hasAttribute('aria-current')?' aria-current="page"':'')+'>'+a.textContent+'<span aria-hidden="true">→</span></a>'});
   var cta=nav.querySelector('a.btn');
   var m=document.createElement('div');m.className='mnav';m.id='mnav';m.setAttribute('role','dialog');m.setAttribute('aria-modal','true');m.setAttribute('aria-label','Meny');
-  m.innerHTML='<div class="mnav-top"><a class="logo" href="./" style="text-decoration:none">fixxa</a><button type="button" class="mnav-close" aria-label="Stäng meny">'+ic('M6 6l12 12M18 6 6 18')+'</button></div><div class="mnav-links">'+links+'</div><a class="btn" href="'+(cta?cta.getAttribute('href'):'./#offert')+'">Begär offert</a>';
+  m.innerHTML='<div class="mnav-top"><a class="logo" href="./" style="text-decoration:none">profila</a><button type="button" class="mnav-close" aria-label="Stäng meny">'+ic('M6 6l12 12M18 6 6 18')+'</button></div><div class="mnav-links">'+links+'</div><a class="btn" href="'+(cta?cta.getAttribute('href'):'./#offert')+'">Begär offert</a>';
   document.body.appendChild(m);
   var close=m.querySelector('.mnav-close');
   function set(o){m.classList.toggle('open',o);document.body.classList.toggle('mnav-lock',o);b.setAttribute('aria-expanded',o?'true':'false');(o?close:b).focus()}
