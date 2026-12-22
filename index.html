@@ -182,6 +182,39 @@ header .btn{padding:10px 18px;min-height:40px;font-size:14px}
 body.mnav-lock{overflow:hidden}
 @media (max-width:640px){.mnav-btn{display:inline-flex}header nav{gap:10px}}
 @media (prefers-reduced-motion:reduce){.mnav.open{animation:none}}
+.ak-dot{display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--green);margin-right:8px;vertical-align:1px}
+.ak-steps{list-style:none;margin:32px 0 0;padding:0;display:flex;flex-direction:column;gap:18px}
+.ak-steps li{display:flex;gap:16px;align-items:flex-start}.ak-steps b{flex:none;width:36px;height:36px;border-radius:50%;background:var(--ink);color:#fff;display:flex;align-items:center;justify-content:center}
+.ak-steps h3{margin:0;font-size:17px;font-weight:600;font-family:Inter,sans-serif;letter-spacing:0}.ak-steps p{margin:4px 0 0;color:var(--muted);font-size:15px}
+.ak-card{flex:1 1 420px;min-width:0;background:#fff;border-radius:36px;padding:36px;box-sizing:border-box}
+#akform{display:flex;flex-direction:column;gap:18px}#akform label{display:flex;flex-direction:column;gap:8px;font-size:14px;font-weight:600}
+#akform input[type=text],#akform input[type=email]{font:inherit;font-weight:400;background:var(--soft);border:0;border-radius:18px;padding:14px 16px}
+.ak-title{margin:0;font-family:Manrope,sans-serif;font-weight:800;font-size:26px;letter-spacing:-.03em}
+.ak-row{display:flex;gap:14px;flex-wrap:wrap}.ak-row label{flex:1 1 160px}
+#akform .ak-drop{position:relative;cursor:pointer;border:2px dashed #B9B2F0;background:#F7F6FF;border-radius:24px;padding:32px 20px;align-items:center;text-align:center;gap:6px}
+#akform .ak-drop.over{background:#ECE9FF}.ak-drop input{position:absolute;inset:0;opacity:0;cursor:pointer}
+.ak-ic{font-size:30px;line-height:1}.ak-drop b{font-size:17px}.ak-drop small{font-weight:400;color:var(--muted)}
+.ak-picked{display:flex;gap:14px;align-items:center;background:#DFF5E8;border-radius:20px;padding:14px 16px}.ak-picked[hidden]{display:none}
+.ak-ext{flex:none;width:44px;height:44px;border-radius:12px;background:#fff;display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:700;color:#13643F}
+.ak-picked div{flex:1;min-width:0}.ak-picked b{display:block;font-size:15px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.ak-picked small{color:#13643F}
+.ak-picked button{font:inherit;cursor:pointer;border:0;background:none;text-decoration:underline;font-size:14px}
+#akform .ak-ok{flex-direction:row;align-items:flex-start;gap:10px;font-size:13px;font-weight:400;line-height:1.5;color:var(--muted)}.ak-ok input{margin-top:3px;accent-color:var(--ink)}
+.ak-done{display:flex;flex-direction:column;align-items:center;text-align:center;gap:10px;padding:40px 8px}.ak-done[hidden]{display:none}.ak-done p{margin:0;max-width:380px;color:var(--muted);line-height:1.5}
+.ak-check{width:88px;height:88px;border-radius:50%;background:var(--green);display:flex;align-items:center;justify-content:center;font-size:36px;font-weight:700}
+#avtalskoll{padding-bottom:64px}.ak-ex{padding-bottom:120px}.ak-kicker{margin:0 0 8px;font-size:14px;font-weight:600;color:var(--violet)}
+.ak-report{background:var(--soft);border-radius:36px;padding:40px;display:flex;flex-wrap:wrap;gap:32px}
+.ak-table{flex:2 1 560px;min-width:0;background:#fff;border-radius:28px;padding:28px;overflow-x:auto}
+.ak-table table{width:100%;border-collapse:collapse;font-size:15px;min-width:520px}.ak-table th{text-align:right;color:var(--muted);font-size:13px;font-weight:600;padding:0 8px 14px}
+.ak-table td{text-align:right;padding:14px 8px;border-top:1px solid #ECEBE7}.ak-table th:first-child,.ak-table td:first-child{text-align:left;padding-left:0}
+.ak-table th,.ak-table td{white-space:nowrap}.ak-table th:first-child,.ak-table td:first-child{white-space:normal;min-width:150px}
+.ak-table td.g{font-weight:600;color:#13643F}.ak-table td.r{font-weight:600;color:#9A3412}.ak-table td.m{color:var(--muted)}
+.ak-tag{display:inline-block;background:#FFF2D6;color:#7A4D00;font-size:13px;font-weight:600;padding:4px 10px;border-radius:999px;white-space:nowrap}
+.ak-note{margin:16px 0 0;display:flex;gap:12px;align-items:flex-start;background:#FFF8E8;border-radius:18px;padding:14px 16px}
+.ak-note span{flex:none;width:24px;height:24px;border-radius:50%;background:#FFE2A8;color:#7A4D00;display:flex;align-items:center;justify-content:center;font-size:14px;font-weight:700}
+.ak-note p{margin:0;font-size:14px;line-height:1.5;color:#4A3A10}.ak-small{margin:12px 0 0;font-size:13px;line-height:1.5;color:var(--muted)}
+.ak-sum{flex:1 1 260px;min-width:0;background:var(--ink);color:#fff;border-radius:28px;padding:32px;display:flex;flex-direction:column;justify-content:space-between;gap:24px}
+.ak-sl{margin:0;font-size:15px;line-height:1.5;color:rgba(255,255,255,.7)}.ak-big{margin:8px 0 12px;font-family:Manrope,sans-serif;font-weight:800;font-size:60px;line-height:1;letter-spacing:-.05em;color:var(--green)}
+@media (max-width:640px){.ak-card{padding:24px 18px;border-radius:28px}.ak-report{padding:16px;border-radius:28px;gap:16px}.ak-table{padding:20px 16px}.ak-big{font-size:48px}#avtalskoll{padding-bottom:40px}.ak-table th:nth-child(2),.ak-table td:nth-child(2){display:none}.ak-table table{min-width:420px}.ak-ex{padding-bottom:72px}}
 </style>
 </head>
 <body>
@@ -240,33 +273,62 @@ body.mnav-lock{overflow:hidden}
 </section>
 
 <section id="avtalskoll" class="band">
-<div class="panel" style="background:var(--lilac)">
-<div class="txt">
-<p class="pill">Lanseras snart · AI-avtalskoll</p>
+<div class="panel" style="background:var(--lilac);align-items:flex-start">
+<div class="txt" style="flex:1 1 420px">
+<p class="pill"><span class="ak-dot"></span>Gratis avtalskoll</p>
 <h2 style="font-size:clamp(44px,6vw,72px);line-height:.98;letter-spacing:-.055em">Betalar ni för mycket?</h2>
-<p class="lead" style="color:#2E2A4A">Snart kan ni ladda upp ert avtal eller en faktura och få ett svar direkt. Vår AI jämför med vårt nätverk, utan att ni behöver läsa några prislistor.</p>
-<p class="lead" style="color:#2E2A4A;font-size:17px">Vill ni ha en jämförelse redan nu? Skicka en förfrågan, så går vi igenom ert avtal manuellt.</p>
-<a href="#offert" class="btn btn-dark" style="margin-top:28px">Skicka en förfrågan</a>
+<p class="lead" style="color:#2E2A4A">Ladda upp en faktura eller ert avtal. Vi jämför varje artikel med priserna i vårt leverantörsnätverk och mejlar en rapport inom en arbetsdag.</p>
+<ol class="ak-steps">
+<li><b>1</b><div><h3>Ladda upp</h3><p>PDF eller foto på en faktura, ett avtal eller en offert.</p></div></li>
+<li><b>2</b><div><h3>Vi jämför</h3><p>AI läser dokumentet, och vi dubbelkollar varje rad mot motsvarande produkter.</p></div></li>
+<li><b>3</b><div><h3>Ni får svar</h3><p>En rapport med vad ni kan spara. Helt gratis och utan krav på att beställa.</p></div></li>
+</ol>
 </div>
-<div class="phone" aria-hidden="true">
-<div class="screen">
-<p class="top">profila · avtalskoll · exempel</p>
-<div class="stage on" data-stage="0">
-<div class="up"><svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#4B36D6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3v4a1 1 0 0 0 1 1h4"/><path d="M17 21H7a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h7l5 5v11a2 2 0 0 1-2 2z"/><path d="M12 11v6"/><path d="M9.5 13.5 12 11l2.5 2.5"/></svg></div>
-<p class="display" style="font-size:26px;margin:0">Ladda upp ert avtal</p>
-<p style="margin:0;font-size:15px;color:var(--muted)">PDF, bild eller faktura</p>
-<span class="btn btn-dark" style="margin-top:8px">Välj fil</span>
+<div class="ak-card">
+<!-- Byt FORMSPREE_ID mot ert formulär-ID (Formspree med filuppladdning) för att ta emot filer direkt -->
+<form id="akform" action="https://formspree.io/f/FORMSPREE_ID" method="POST" enctype="multipart/form-data">
+<input type="hidden" name="_subject" value="Ny avtalskoll">
+<p class="ak-title">Starta en avtalskoll</p>
+<label class="ak-drop" id="ak-drop"><input type="file" name="fil" id="ak-file" accept=".pdf,.jpg,.jpeg,.png,application/pdf,image/*" required>
+<span class="ak-ic">&#8679;</span><b>Dra hit en fil eller klicka för att välja</b><small>PDF, JPG eller PNG · max 10 MB</small></label>
+<div class="ak-picked" id="ak-picked" hidden><span class="ak-ext">PDF</span><div><b id="ak-name"></b><small>Vald fil</small></div><button type="button" id="ak-change">Byt fil</button></div>
+<div class="ak-row">
+<label>Företag<input type="text" name="foretag" required></label>
+<label>Namn<input type="text" name="namn" required></label>
 </div>
-<div class="stage" data-stage="1" style="justify-content:flex-start">
-<div class="file"><span>PDF</span>Avtal_profilprodukter.pdf</div>
-<div class="steps"><div class="step"><span class="ind"></span>Läser avtalet</div><div class="step"><span class="ind"></span>Hittar artiklar och villkor</div><div class="step"><span class="ind"></span>Jämför med vårt nätverk</div></div>
+<label>E-post för rapporten<input type="email" name="email" required></label>
+<label>Ungefär hur mycket köper ni per år? (valfritt)<input type="text" name="volym" placeholder="T.ex. 200 t-shirts och 100 muggar"></label>
+<label class="ak-ok"><input type="checkbox" name="samtycke" required>Vi använder dokumentet bara för jämförelsen och raderar det inom 30 dagar.</label>
+<button type="submit" class="btn btn-dark">Skicka för jämförelse</button>
+</form>
+<div class="ak-done" id="ak-done" hidden>
+<span class="ak-check">&#10003;</span>
+<p class="ak-title" style="margin:8px 0 0">Tack! Ett steg kvar.</p>
+<p id="ak-done-txt">Vi har öppnat ett mejl till info@profila.se. Bifoga er fil i mejlet och skicka, så får ni rapporten inom en arbetsdag.</p>
 </div>
-<div class="stage" data-stage="2">
-<div class="yes">YES!</div>
-<p class="display" style="font-size:30px;line-height:1.05;margin:8px 0 0">Vi kan göra det billigare.</p>
-<p style="margin:0;font-size:15px;color:var(--muted)">Exempel på hur ett svar kan se ut.</p>
 </div>
 </div>
+</section>
+
+<section class="wrap ak-ex">
+<p class="ak-kicker">Exempel på rapport</p>
+<h3 class="h2" style="margin:0 0 28px">Så här ser svaret ut</h3>
+<div class="ak-report">
+<div class="ak-table"><table>
+<thead><tr><th>Artikel</th><th>Antal</th><th>Ni betalar</th><th>Hos Profila</th><th>Skillnad</th></tr></thead>
+<tbody>
+<tr><td>T-shirt med tryck, 1 färg</td><td>200</td><td>129 kr/st</td><td>98 kr/st</td><td class="g">−6 200 kr</td></tr>
+<tr><td>Hoodie med brodyr</td><td>50</td><td>459 kr/st</td><td>389 kr/st</td><td class="g">−3 500 kr</td></tr>
+<tr><td>Termosmugg med logga</td><td>100</td><td>189 kr/st</td><td>165 kr/st</td><td class="g">−2 400 kr</td></tr>
+<tr><td>Pennor med tryck</td><td>500</td><td>6 kr/st</td><td>7 kr/st</td><td class="r">+500 kr</td></tr>
+<tr><td>Specialtillverkad pin, 25 mm</td><td>300</td><td>22 kr/st</td><td><span class="ak-tag">Vi tar fram pris</span></td><td class="m">–</td></tr>
+</tbody></table>
+<div class="ak-note"><span>i</span><p><b>1 artikel saknade en direkt jämförelse.</b> Vi frågar våra leverantörer och skickar ett pris inom två arbetsdagar.</p></div>
+<p class="ak-small">Vi visar även rader där ni redan har ett bra pris. Priserna gäller samma antal och samma typ av tryck som på er faktura.</p>
+</div>
+<div class="ak-sum">
+<div><p class="ak-sl">Möjlig besparing per år</p><p class="ak-big">11 600 kr</p><p class="ak-sl" style="color:rgba(255,255,255,.78)">Ungefär 16 % lägre än i dag, på 3 av 4 jämförda artiklar.</p></div>
+<a href="#avtalskoll" class="btn" style="background:var(--green);color:var(--ink)">Starta en avtalskoll</a>
 </div>
 </div>
 </section>
@@ -342,14 +404,6 @@ body.mnav-lock{overflow:hidden}
   var words=['kläder','merch','resor','visitkort','tryck','hemsidor','julklappar'], colors=['#E8501A','#4B36D6','#13865A','#B0329E','#D6336C','#0E7F86','#B45309'];
   var hw=['behöver','vill ha','längtar efter','saknar','önskar'], hc=['#FFB48A','#C4B8FF','#7FE3B0','#F7A8E6','#FFD27A'], i=0, hi=0;
   setInterval(function(){i=(i+1)%words.length;hi=(hi+1)%hw.length;swap('fx-word',words[i],colors[i]);swap('hero-word',hw[hi],hc[hi])},2000);
-  var stages=document.querySelectorAll('.stage'), steps=document.querySelectorAll('.step'), t=0;
-  function show(s){stages.forEach(function(el){el.classList.toggle('on',el.getAttribute('data-stage')==s)})}
-  function tick(){
-    var seq=[[0],[1,0],[1,1],[1,2],[2],[2]];var cur=seq[t%seq.length];show(cur[0]);
-    steps.forEach(function(el,k){el.className='step'+(cur[0]!==1?'':(k<cur[1]?' done':k===cur[1]?' active':''));el.querySelector('.ind').textContent=(cur[0]===1&&k<cur[1])?'✓':''});
-    t++;
-  }
-  if(!window.matchMedia('(prefers-reduced-motion: reduce)').matches){tick();setInterval(tick,1400)}else{show(2)}
 })();
 </script>
 <script>
@@ -369,6 +423,28 @@ body.mnav-lock{overflow:hidden}
   m.addEventListener('click',function(e){if(e.target.closest&&e.target.closest('a'))set(false)});
   document.addEventListener('keydown',function(e){if(e.key==='Escape'&&m.classList.contains('open'))set(false)});
   window.addEventListener('resize',function(){if(window.innerWidth>640&&m.classList.contains('open'))set(false)});
+})();
+</script>
+<script>
+(function(){
+  var f=document.getElementById('akform');if(!f)return;
+  var inp=document.getElementById('ak-file'),drop=document.getElementById('ak-drop'),picked=document.getElementById('ak-picked'),nm=document.getElementById('ak-name');
+  function upd(){var x=inp.files&&inp.files[0];if(x){nm.textContent=x.name;picked.querySelector('.ak-ext').textContent=(x.name.split('.').pop()||'FIL').slice(0,4).toUpperCase();picked.hidden=false;drop.style.display='none'}else{picked.hidden=true;drop.style.display=''}}
+  inp.addEventListener('change',upd);
+  document.getElementById('ak-change').addEventListener('click',function(){inp.value='';upd();inp.click()});
+  ['dragenter','dragover'].forEach(function(e){drop.addEventListener(e,function(){drop.classList.add('over')})});
+  ['dragleave','drop'].forEach(function(e){drop.addEventListener(e,function(){drop.classList.remove('over')})});
+  var done=function(){f.hidden=true;document.getElementById('ak-done').hidden=false};
+  f.addEventListener('submit',function(ev){
+    ev.preventDefault();
+    var d=new FormData(f);
+    if(f.action.indexOf('FORMSPREE_ID')!==-1){
+      var body='Hej!\n\nVi vill ha en avtalskoll.\n\nFöretag: '+(d.get('foretag')||'')+'\nNamn: '+(d.get('namn')||'')+'\nE-post: '+(d.get('email')||'')+'\nVolym per år: '+(d.get('volym')||'')+'\n\n(Bifoga er faktura eller ert avtal i det här mejlet.)';
+      location.href='mailto:info@profila.se?subject='+encodeURIComponent('Avtalskoll – '+(d.get('foretag')||''))+'&body='+encodeURIComponent(body);
+      done();return;
+    }
+    fetch(f.action,{method:'POST',body:d,headers:{Accept:'application/json'}}).then(function(r){if(!r.ok)throw 0;document.getElementById('ak-done-txt').textContent='Vi har fått er fil. Ni får rapporten till '+d.get('email')+' inom en arbetsdag.';document.querySelector('#ak-done .ak-title').textContent='Tack! Vi jämför nu.';done()}).catch(function(){alert('Något gick fel. Mejla gärna filen till info@profila.se.')});
+  });
 })();
 </script>
 </body>
